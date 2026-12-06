@@ -1,0 +1,1458 @@
+{
+  "verified_at": "2026-12-07T01:40:34.513678+08:00",
+  "tested_application_commit": "3fd2ef929f68ed1242805963850b18a125042e5a",
+  "production_origin": "https://me.kevintao1024.com",
+  "alias": "https://me.ifree.love",
+  "netlify": {
+    "project": "resume-ifree",
+    "production_branch": "main",
+    "deploy_id": "6b159ca238f3aae374ef063f",
+    "state": "Published",
+    "confirmation": "Read from authenticated Netlify Deploys UI",
+    "deploy_seconds": 16
+  },
+  "static_build": {
+    "status": "PASS",
+    "checks": 1198,
+    "pages": 20,
+    "failures": [],
+    "routes": [
+      "/duolingo/work/7-days-to-make-a-move/",
+      "/duolingo/work/your-first-checkmate/",
+      "/duolingo/work/duos-worst-move/",
+      "/duolingo/work/chess-irl/",
+      "/duolingo/work/beat-oscar/",
+      "/duolingo/work/duo-vs-ai/",
+      "/duolingo/work/iphone-duo/",
+      "/duolingo/",
+      "/duolingo/strategy/",
+      "/duolingo/lab/",
+      "/zh/duolingo/work/7-days-to-make-a-move/",
+      "/zh/duolingo/work/your-first-checkmate/",
+      "/zh/duolingo/work/duos-worst-move/",
+      "/zh/duolingo/work/chess-irl/",
+      "/zh/duolingo/work/beat-oscar/",
+      "/zh/duolingo/work/duo-vs-ai/",
+      "/zh/duolingo/work/iphone-duo/",
+      "/zh/duolingo/",
+      "/zh/duolingo/strategy/",
+      "/zh/duolingo/lab/"
+    ]
+  },
+  "http": {
+    "status": "PASS",
+    "origin": "https://me.kevintao1024.com",
+    "pages": [
+      {
+        "route": "/duolingo/work/7-days-to-make-a-move/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/7-days-to-make-a-move/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/work/your-first-checkmate/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/your-first-checkmate/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/work/duos-worst-move/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/duos-worst-move/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/work/chess-irl/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/chess-irl/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/work/beat-oscar/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/beat-oscar/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/work/duo-vs-ai/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/duo-vs-ai/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/work/iphone-duo/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/work/iphone-duo/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/strategy/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/strategy/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/duolingo/lab/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/duolingo/lab/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "en",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/7-days-to-make-a-move/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/7-days-to-make-a-move/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/your-first-checkmate/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/your-first-checkmate/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/duos-worst-move/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/duos-worst-move/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/chess-irl/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/chess-irl/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/beat-oscar/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/beat-oscar/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/duo-vs-ai/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/duo-vs-ai/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/work/iphone-duo/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/iphone-duo/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/strategy/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/strategy/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      },
+      {
+        "route": "/zh/duolingo/lab/",
+        "http_status": 200,
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/lab/",
+        "contact": "mailto:taokevin1024@gmail.com",
+        "og_image": "https://me.kevintao1024.com/duolingo/media/social-share.png",
+        "language": "zh-CN",
+        "h1_count": 1
+      }
+    ],
+    "assets": [
+      {
+        "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "http_status": 200,
+        "content_type": "application/javascript",
+        "bytes": 1239
+      },
+      {
+        "path": "/duolingo/favicon.svg",
+        "http_status": 200,
+        "content_type": "image/svg+xml",
+        "bytes": 239
+      },
+      {
+        "path": "/duolingo/media/move-01-cover.jpg",
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 54684
+      },
+      {
+        "path": "/duolingo/media/move-01-en.vtt",
+        "http_status": 200,
+        "content_type": "text/vtt; charset=UTF-8",
+        "bytes": 463
+      },
+      {
+        "path": "/duolingo/media/move-01-frame-1.jpg",
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 38609
+      },
+      {
+        "path": "/duolingo/media/move-01-frame-2.jpg",
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 35731
+      },
+      {
+        "path": "/duolingo/media/move-01-frame-3.jpg",
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 34545
+      },
+      {
+        "path": "/duolingo/media/move-01-zh.vtt",
+        "http_status": 200,
+        "content_type": "text/vtt; charset=UTF-8",
+        "bytes": 420
+      },
+      {
+        "path": "/duolingo/media/move-01.mp4",
+        "http_status": 200,
+        "content_type": "video/mp4",
+        "bytes": 2660044,
+        "sha256": "8e4b7454277d5975723c4c4040446014a00c988770d037c03f78ae28c61cdd0c"
+      },
+      {
+        "path": "/duolingo/media/social-share.png",
+        "http_status": 200,
+        "content_type": "image/png",
+        "bytes": 38406
+      },
+      {
+        "path": "/duolingo/portfolio.min.66ec6dba8c621298258456767695e784fcdc8858a38f93b590c4dac940ad3703.js",
+        "http_status": 200,
+        "content_type": "application/javascript; charset=UTF-8",
+        "bytes": 1795
+      },
+      {
+        "path": "/duolingo/portfolio.min.f2321c74e1f581c5c66a0a9fe866550ba9bae799817d70df6a0e068be97b5a7a.css",
+        "http_status": 200,
+        "content_type": "text/css; charset=UTF-8",
+        "bytes": 27413
+      }
+    ],
+    "video_range": {
+      "status": 206,
+      "content_range": "bytes 0-1023/2660044",
+      "bytes": 1024
+    },
+    "resume_routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "new_email": true
+      },
+      {
+        "route": "/zh/",
+        "status": 200,
+        "new_email": true
+      }
+    ],
+    "failures": []
+  },
+  "layout": {
+    "status": "PASS",
+    "viewportPageChecks": 50,
+    "errors": [],
+    "broken": [],
+    "results": [
+      {
+        "path": "/duolingo/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.5625,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.71,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/iphone-duo/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562505,
+        "objectFit": "contain",
+        "videoVisibleFraction": 1,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/your-first-checkmate/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/strategy/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/lab/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.5625,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.71,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/iphone-duo/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562505,
+        "objectFit": "contain",
+        "videoVisibleFraction": 1,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/your-first-checkmate/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/strategy/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/lab/",
+        "viewport": "1440x900",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.5625,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.579,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/iphone-duo/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562505,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.886,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/your-first-checkmate/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/strategy/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/lab/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.5625,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.579,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/iphone-duo/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562505,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.886,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/your-first-checkmate/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/strategy/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/lab/",
+        "viewport": "1280x800",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562502,
+        "objectFit": "contain",
+        "videoVisibleFraction": 1,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/iphone-duo/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562505,
+        "objectFit": "contain",
+        "videoVisibleFraction": 1,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/your-first-checkmate/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/strategy/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/lab/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562502,
+        "objectFit": "contain",
+        "videoVisibleFraction": 1,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/iphone-duo/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562505,
+        "objectFit": "contain",
+        "videoVisibleFraction": 1,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/your-first-checkmate/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/strategy/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/lab/",
+        "viewport": "768x1024",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562503,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.503,
+        "playVisible": false,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/iphone-duo/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562503,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.675,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/your-first-checkmate/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/strategy/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/lab/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562503,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.503,
+        "playVisible": false,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/iphone-duo/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562503,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.735,
+        "playVisible": true,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/your-first-checkmate/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/strategy/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/lab/",
+        "viewport": "390x844",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562501,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.232,
+        "playVisible": false,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/iphone-duo/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562501,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.408,
+        "playVisible": false,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/work/your-first-checkmate/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/strategy/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/duolingo/lab/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562501,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.182,
+        "playVisible": false,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/iphone-duo/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": 0.562501,
+        "objectFit": "contain",
+        "videoVisibleFraction": 0.425,
+        "playVisible": false,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/work/your-first-checkmate/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/strategy/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      },
+      {
+        "path": "/zh/duolingo/lab/",
+        "viewport": "375x667",
+        "overflow": 0,
+        "overlappingNavigation": false,
+        "clippedText": [],
+        "videoRatio": null,
+        "objectFit": null,
+        "videoVisibleFraction": null,
+        "playVisible": null,
+        "initialVideoSource": null,
+        "initialMp4Requests": 0
+      }
+    ]
+  },
+  "interactions": {
+    "status": "PASS",
+    "checks": 70,
+    "results": [
+      {
+        "name": "No MP4 requested before activation",
+        "status": "PASS",
+        "evidence": {
+          "src": null,
+          "requests": 0,
+          "events": [
+            "campaign_view"
+          ]
+        }
+      },
+      {
+        "name": "Campaign view event",
+        "status": "PASS",
+        "evidence": {
+          "src": null,
+          "requests": 0,
+          "events": [
+            "campaign_view"
+          ]
+        }
+      },
+      {
+        "name": "Visible keyboard focus and skip link",
+        "status": "PASS",
+        "evidence": {
+          "skip": true,
+          "outline": "2px",
+          "visible": true
+        }
+      },
+      {
+        "name": "Skip link focuses the main landmark",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Keyboard playback with native inline controls",
+        "status": "PASS",
+        "evidence": {
+          "source": "https://me.kevintao1024.com/duolingo/media/move-01.mp4",
+          "width": 1080,
+          "height": 1920,
+          "inline": true,
+          "controls": true,
+          "events": [
+            "campaign_view",
+            "video_play"
+          ]
+        }
+      },
+      {
+        "name": "Video play event",
+        "status": "PASS",
+        "evidence": {
+          "source": "https://me.kevintao1024.com/duolingo/media/move-01.mp4",
+          "width": 1080,
+          "height": 1920,
+          "inline": true,
+          "controls": true,
+          "events": [
+            "campaign_view",
+            "video_play"
+          ]
+        }
+      },
+      {
+        "name": "No media layout shift on activation",
+        "status": "PASS",
+        "evidence": {
+          "before": {
+            "x": 20,
+            "y": 522.953125,
+            "width": 350,
+            "height": 622.21875
+          },
+          "after": {
+            "x": 20,
+            "y": 256.953125,
+            "width": 350,
+            "height": 622.21875
+          }
+        }
+      },
+      {
+        "name": "Pause, mute, and volume state",
+        "status": "PASS",
+        "evidence": {
+          "paused": true,
+          "muted": true,
+          "volume": 0.35
+        }
+      },
+      {
+        "name": "Resume and unmute",
+        "status": "PASS",
+        "evidence": {
+          "paused": false,
+          "muted": false
+        }
+      },
+      {
+        "name": "English and Chinese caption files load",
+        "status": "PASS",
+        "evidence": {
+          "captions": [
+            {
+              "language": "en",
+              "cues": 7
+            },
+            {
+              "language": "zh",
+              "cues": 7
+            }
+          ]
+        }
+      },
+      {
+        "name": "Video completion event",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Background tab pauses playback",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Navigation pauses the previous video",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 1 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 1 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 2 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 2 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 2 has no fake media /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 3 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 3 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 3 has no fake media /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 4 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 4 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 4 has no fake media /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 5 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 5 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 5 has no fake media /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 6 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 6 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 6 has no fake media /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 7 route /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 7 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 7 has no fake media /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Next Move loops to MOVE 01 /en",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 1 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 1 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 2 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 2 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 2 has no fake media /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 3 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 3 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 3 has no fake media /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 4 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 4 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 4 has no fake media /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 5 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 5 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 5 has no fake media /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 6 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 6 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 6 has no fake media /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "MOVE 7 route /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Direct reload MOVE 7 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Concept MOVE 7 has no fake media /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Next Move loops to MOVE 01 /zh",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Chinese to English preserves current case",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "English to Chinese preserves current case",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "contact_click event",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "social_link_click event",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Contact uses existing email",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Case link opens produced work",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Move detail event survives navigation",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Two-player concurrency fixture loaded",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Only one video can play at a time",
+        "status": "PASS",
+        "evidence": {
+          "concurrency": [
+            {
+              "paused": true,
+              "source": "https://me.kevintao1024.com/duolingo/media/move-01.mp4"
+            },
+            {
+              "paused": false,
+              "source": ""
+            }
+          ]
+        }
+      },
+      {
+        "name": "Fixture removed from the actual portfolio",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "No unhandled portfolio browser exceptions",
+        "status": "PASS",
+        "evidence": {
+          "errors": []
+        }
+      },
+      {
+        "name": "Resume opens the existing profile",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Resume click event survives navigation",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Existing mobile resume menu exposes the campaign",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Existing resume links back to campaign",
+        "status": "PASS",
+        "evidence": {}
+      }
+    ]
+  },
+  "fullscreen": {
+    "status": "PASS",
+    "nativeWindow": true,
+    "granted": true
+  },
+  "lighthouse": [
+    {
+      "source_report": "lighthouse-production-case-mobile.report.json",
+      "url": "https://me.kevintao1024.com/duolingo/work/iphone-duo/",
+      "fetch_time": "2026-12-06T17:37:38.796Z",
+      "version": "13.7.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": "1.2 s",
+        "largest-contentful-paint": "1.5 s",
+        "cumulative-layout-shift": "0",
+        "total-blocking-time": "0 ms"
+      }
+    },
+    {
+      "source_report": "lighthouse-production-home-mobile.report.json",
+      "url": "https://me.kevintao1024.com/duolingo/",
+      "fetch_time": "2026-12-06T17:37:38.796Z",
+      "version": "13.7.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": "1.2 s",
+        "largest-contentful-paint": "1.5 s",
+        "cumulative-layout-shift": "0",
+        "total-blocking-time": "0 ms"
+      }
+    }
+  ]
+}

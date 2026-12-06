@@ -14,7 +14,9 @@ hugo server --bind 127.0.0.1 --port 1313 --disableFastRender --noHTTPCache
 hugo --gc --minify
 ```
 
-生产构建仍输出至 `public/`。本次没有发布到生产环境。旧主题会产生 `.Site.Data` 弃用警告，基础构建时已存在；新专题使用 `hugo.Data`。
+生产构建输出至 `public/`。现有 Netlify 项目 `resume-ifree` 从 `main` 自动构建与发布，[me.kevintao1024.com](https://me.kevintao1024.com/) 为主域名，[me.ifree.love](https://me.ifree.love/) 为已有别名。专题 canonical、语言 alternates 与分享图地址根据 Hugo 的构建 BaseURL 生成。发布与线上实测见 `duolingo-production-acceptance-report.md`。
+
+旧主题会产生 `.Site.Data` 弃用警告，基础构建时已存在；新专题使用 `hugo.Data`。
 
 ## 页面与内容
 
