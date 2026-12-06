@@ -3,7 +3,7 @@
 {{ $copy := index hugo.Data.duolingo .Site.Language.Lang }}
 {{ $home := "duolingo/" | relLangURL }}
 {{ $resume := "/" | relLangURL }}
-{{ $canonical := printf "https://me.ifree.love%s" .RelPermalink }}
+{{ $canonical := .Permalink }}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,20 +13,20 @@
   <meta name="description" content="{{ .Description }}">
   <meta name="author" content="Kevin">
   <link rel="canonical" href="{{ $canonical }}">
-  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ if eq .Language.Lang "zh" }}zh-CN{{ else }}en{{ end }}" href="{{ printf "https://me.ifree.love%s" .RelPermalink }}">{{ end }}
-  {{ range .AllTranslations }}{{ if eq .Language.Lang "en" }}<link rel="alternate" hreflang="x-default" href="{{ printf "https://me.ifree.love%s" .RelPermalink }}">{{ end }}{{ end }}
+  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ if eq .Language.Lang "zh" }}zh-CN{{ else }}en{{ end }}" href="{{ .Permalink }}">{{ end }}
+  {{ range .AllTranslations }}{{ if eq .Language.Lang "en" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="#DuoToMove / Kevin">
   <meta property="og:title" content="{{ if .IsSection }}#DuoToMove — Every trend is a new move.{{ else }}{{ .Title }} — #DuoToMove{{ end }}">
   <meta property="og:description" content="{{ .Description }}">
   <meta property="og:url" content="{{ $canonical }}">
   <meta property="og:locale" content="{{ if eq .Site.Language.Lang "zh" }}zh_CN{{ else }}en_US{{ end }}">
-  <meta property="og:image" content="https://me.ifree.love/duolingo/media/social-share.png">
+  <meta property="og:image" content="{{ "duolingo/media/social-share.png" | absURL }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="#DuoToMove — Every trend is a new move. An independent portfolio by Kevin.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://me.ifree.love/duolingo/media/social-share.png">
+  <meta name="twitter:image" content="{{ "duolingo/media/social-share.png" | absURL }}">
   <link rel="icon" href="{{ "/duolingo/favicon.svg" | relURL }}" type="image/svg+xml">
   {{ $style := resources.Get "duolingo/portfolio.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">

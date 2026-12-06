@@ -88,10 +88,10 @@ def main():
         check("#DuoToMove" in html, f"Series identity: {route}")
         check(len(doc.tags("main")) == 1, f"Main landmark: {route}")
         links = doc.tags("link")
-        check(any(a.get("rel") == "canonical" and a.get("href") == "https://me.ifree.love" + route for a in links), f"Canonical: {route}")
+        check(any(a.get("rel") == "canonical" and a.get("href") == "https://me.kevintao1024.com" + route for a in links), f"Canonical: {route}")
         check(len([a for a in links if a.get("rel") == "alternate"]) == 3, f"Language alternates: {route}")
         check(any(a.get("name") == "description" and a.get("content") for a in doc.tags("meta")), f"Description: {route}")
-        check(any(a.get("property") == "og:image" and a.get("content") == "https://me.ifree.love/duolingo/media/social-share.png" for a in doc.tags("meta")), f"Open Graph: {route}")
+        check(any(a.get("property") == "og:image" and a.get("content") == "https://me.kevintao1024.com/duolingo/media/social-share.png" for a in doc.tags("meta")), f"Open Graph: {route}")
         check(any(a.get("href") == "mailto:taokevin1024@gmail.com" for a in doc.tags("a")), f"Contact: {route}")
         for image in doc.tags("img"):
             check(bool(image.get("alt")), f"Image alt: {route}")

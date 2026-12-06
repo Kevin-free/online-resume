@@ -392,4 +392,3 @@ npx --yes lighthouse@13.7.0 http://127.0.0.1:1327/duolingo/work/iphone-duo/ --ch
 - [static/duolingo/media/move-01-zh.vtt](../static/duolingo/media/move-01-zh.vtt)
 - [static/duolingo/media/move-01.mp4](../static/duolingo/media/move-01.mp4)
 - [static/duolingo/media/social-share.png](../static/duolingo/media/social-share.png)
-
