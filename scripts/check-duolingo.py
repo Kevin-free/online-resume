@@ -92,7 +92,7 @@ def main():
         check(len([a for a in links if a.get("rel") == "alternate"]) == 3, f"Language alternates: {route}")
         check(any(a.get("name") == "description" and a.get("content") for a in doc.tags("meta")), f"Description: {route}")
         check(any(a.get("property") == "og:image" and a.get("content") == "https://me.ifree.love/duolingo/media/social-share.png" for a in doc.tags("meta")), f"Open Graph: {route}")
-        check(any(a.get("href") == "mailto:kevintao@ifree.love" for a in doc.tags("a")), f"Contact: {route}")
+        check(any(a.get("href") == "mailto:taokevin1024@gmail.com" for a in doc.tags("a")), f"Contact: {route}")
         for image in doc.tags("img"):
             check(bool(image.get("alt")), f"Image alt: {route}")
             check(bool(image.get("width") and image.get("height")), f"Image dimensions: {route}")

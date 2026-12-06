@@ -32,7 +32,7 @@ user_groups:
   - Researchers
   - Visitors
 highlight_name: false
-email: "kevintao@ifree.love"
+email: "taokevin1024@gmail.com"
 ---
 
 文涛是一名拥有 10 年开发经验的专业软件工程师，擅长游戏和 AI 软件开发。他深度使用 OpenAI、Claude、DeepSeek 等大模型，构建过多个生产级 AI 项目。他在个人[博客](https://kevintao1024.com)上记录自己在技术和生活的学习心得。他喜欢编程并在[GitHub](https://github.com/Kevin-free)上开源个人项目。他秉承“学与成长”的理念，不断学习和探索新的技术领域。首批 OpenClaw 养虾高手，自动化 IP 自媒体和 AI 编程。

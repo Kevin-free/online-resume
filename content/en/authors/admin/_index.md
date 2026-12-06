@@ -32,7 +32,7 @@ user_groups:
   - Researchers
   - Visitors
 highlight_name: false
-email: "kevintao@ifree.love"
+email: "taokevin1024@gmail.com"
 ---
 
 Kevin is a professional software engineer with 10 years of development experience, specializing in game and AI software development. He works extensively with LLMs (OpenAI, Claude, DeepSeek) and has built multiple production-grade AI projects. He records his learning about technology and life on his personal [Blog](https://kevintao1024.com). He enjoys programming and open-sources his personal projects on [GitHub](https://github.com/Kevin-free). He embraces the philosophy of "learn and grow," continuously exploring new technical frontiers. An early OpenClaw power user, automating IP content creation and AI-powered development.

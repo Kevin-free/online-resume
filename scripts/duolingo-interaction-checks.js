@@ -111,7 +111,7 @@ async (page) => {
     await page.locator(selector).first().click();
     check(await page.evaluate(name => window.dataLayer.some(e => e.event === name), event), `${event} event`);
   }
-  check(await page.locator('[data-analytics="contact_click"]').getAttribute('href') === 'mailto:kevintao@ifree.love', 'Contact uses existing email');
+  check(await page.locator('[data-analytics="contact_click"]').getAttribute('href') === 'mailto:taokevin1024@gmail.com', 'Contact uses existing email');
   await page.evaluate(() => window.addEventListener('duotomove:analytics', event => {
     if (event.detail.event === 'move_detail_click') sessionStorage.setItem('duotomove-test-detail-event', 'true');
   }));
