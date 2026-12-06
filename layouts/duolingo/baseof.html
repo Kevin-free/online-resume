@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="{{ if eq .Site.Language.Lang "zh" }}zh-CN{{ else }}en{{ end }}">
+{{ $copy := index hugo.Data.duolingo .Site.Language.Lang }}
+{{ $home := "duolingo/" | relLangURL }}
+{{ $resume := "/" | relLangURL }}
+{{ $canonical := printf "https://me.ifree.love%s" .RelPermalink }}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>{{ if .IsSection }}#DuoToMove — Duolingo Chess Marketing Portfolio | Kevin{{ else }}{{ .Title }} — #DuoToMove | Kevin{{ end }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <meta name="author" content="Kevin">
+  <link rel="canonical" href="{{ $canonical }}">
+  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ if eq .Language.Lang "zh" }}zh-CN{{ else }}en{{ end }}" href="{{ printf "https://me.ifree.love%s" .RelPermalink }}">{{ end }}
+  {{ range .AllTranslations }}{{ if eq .Language.Lang "en" }}<link rel="alternate" hreflang="x-default" href="{{ printf "https://me.ifree.love%s" .RelPermalink }}">{{ end }}{{ end }}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="#DuoToMove / Kevin">
+  <meta property="og:title" content="{{ if .IsSection }}#DuoToMove — Every trend is a new move.{{ else }}{{ .Title }} — #DuoToMove{{ end }}">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:url" content="{{ $canonical }}">
+  <meta property="og:locale" content="{{ if eq .Site.Language.Lang "zh" }}zh_CN{{ else }}en_US{{ end }}">
+  <meta property="og:image" content="https://me.ifree.love/duolingo/media/social-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="#DuoToMove — Every trend is a new move. An independent portfolio by Kevin.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://me.ifree.love/duolingo/media/social-share.png">
+  <link rel="icon" href="{{ "/duolingo/favicon.svg" | relURL }}" type="image/svg+xml">
+  {{ $style := resources.Get "duolingo/portfolio.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+  {{ $script := resources.Get "duolingo/portfolio.js" | minify | fingerprint }}
+  <script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+  {{/* Use the existing analytics setting only when it contains a working GA4 property. */}}
+  {{ with .Site.Params.marketing.google_analytics }}{{ if hasPrefix . "G-" }}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ . }}');</script>
+  {{ end }}{{ end }}
+</head>
+<body data-page-kind="{{ .Params.page_kind | default "campaign" }}"{{ with .Params.move_number }} data-move-number="{{ . }}"{{ end }}>
+  <a class="skip-link" href="#main">{{ $copy.ui.skip }}</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="{{ $home }}" aria-label="#DuoToMove — {{ $copy.nav.home }}"><span class="brand-dot" aria-hidden="true"></span>#DuoToMove</a>
+    <nav aria-label="{{ $copy.ui.navigation }}">
+      <a href="{{ $home }}#work"{{ if or .IsSection (eq .Params.page_kind "move") }} aria-current="{{ if .IsSection }}page{{ else }}true{{ end }}"{{ end }}>{{ $copy.nav.work }}</a>
+      <a href="{{ $home }}strategy/"{{ if eq .Params.page_kind "strategy" }} aria-current="page"{{ end }}>{{ $copy.nav.strategy }}</a>
+      <a href="{{ $home }}lab/"{{ if eq .Params.page_kind "lab" }} aria-current="page"{{ end }}>{{ $copy.nav.lab }}</a>
+      <a href="{{ $resume }}#about">{{ $copy.nav.about }}</a>
+    </nav>
+    {{ range .Translations }}<a class="language-link" href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}" aria-label="EN / 中文 — {{ if eq .Language.Lang "zh" }}切换到中文{{ else }}Switch to English{{ end }}">EN <span aria-hidden="true">/</span> 中文</a>{{ end }}
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="site-footer wrap">
+    <div class="footer-top">
+      <div><p class="eyebrow">{{ $copy.about.label }}</p><h2>{{ $copy.about.title }}</h2><p class="footer-bio">{{ $copy.about.body }}</p></div>
+      <div class="footer-links">
+        <a class="text-link" href="{{ $resume }}" data-analytics="resume_click">{{ $copy.ui.resume }} <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="mailto:{{ .Site.Params.email }}" data-analytics="contact_click">{{ $copy.ui.contact }} <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/kevintao1024/" target="_blank" rel="noopener noreferrer" data-analytics="social_link_click">LinkedIn ↗</a>
+        <a href="https://github.com/Kevin-free" target="_blank" rel="noopener noreferrer" data-analytics="social_link_click">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>{{ $copy.disclaimer }}</p><a href="#main">{{ $copy.ui.top }} ↑</a></div>
+    <div class="colophon"><span>© {{ now.Year }} Kevin</span><span>Every trend is a new move.</span></div>
+  </footer>
+</body>
+</html>

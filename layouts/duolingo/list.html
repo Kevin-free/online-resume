@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{ $copy := index hugo.Data.duolingo .Site.Language.Lang }}
+{{ $moves := sort (where (where .Site.RegularPages "Type" "duolingo") "Params.page_kind" "move") "Params.move_number" }}
+{{ $produced := where $moves "Params.video" "ne" "" }}
+{{ $upcoming := where $moves "Params.video" "" }}
+<section class="campaign-header" aria-labelledby="campaign-title">
+  <div class="header-kicker"><p class="eyebrow">PRODUCT MARKETING / DUOLINGO CHESS</p><span class="eyebrow independent">{{ $copy.home.independent }}</span></div>
+  <h1 id="campaign-title">#DuoToMove<span class="title-period" aria-hidden="true">.</span></h1>
+  <div class="campaign-byline"><p>{{ $copy.home.slogan }}</p><p><strong>Kevin</strong><span>{{ $copy.home.disciplines }}</span></p></div>
+</section>
+
+<section id="work" class="work-section" aria-labelledby="work-title">
+  <div class="section-heading"><h2 id="work-title">{{ $copy.home.moves }}</h2><span class="eyebrow">{{ $copy.home.workNote }}</span></div>
+  <div class="moves-grid{{ if eq (len $produced) 1 }} moves-grid--single{{ end }}">
+    {{ range $i, $move := $produced }}
+    <article class="move-feature">
+      <div class="move-intro">
+        <div class="move-meta"><span class="eyebrow">MOVE {{ printf "%02d" (int .Params.move_number) }}</span><span class="status"><span aria-hidden="true"></span>{{ index $copy.status .Params.status }}</span></div>
+        <h3><a href="{{ .RelPermalink }}" data-analytics="move_detail_click" data-move="{{ .Params.move_number }}">{{ .Title }} <span class="heading-arrow" aria-hidden="true">↗</span></a></h3>
+        <p class="move-summary">{{ .Params.summary }}</p>
+        <p class="objective">{{ .Params.objective }}</p>
+        <a class="text-link case-link" href="{{ .RelPermalink }}" data-analytics="move_detail_click" data-move="{{ .Params.move_number }}">{{ $copy.ui.case }} <span aria-hidden="true">↗</span></a>
+        <p class="quiet work-caption">{{ $copy.home.productionNote }}</p>
+      </div>
+      {{ partial "duolingo/video.html" (dict "page" . "copy" $copy "eager" (eq $i 0)) }}
+    </article>
+    {{ end }}
+  </div>
+</section>
+
+<section class="campaign-story ruled-section" aria-labelledby="idea-title">
+  <div class="section-heading"><h2 id="idea-title">{{ $copy.home.ideaTitle }}</h2><span class="eyebrow">01 / THE THINKING</span></div>
+  <div class="story-grid">
+    {{ range $copy.home.story }}<div><h3 class="eyebrow">{{ .label }}</h3><p>{{ .text }}</p>{{ with .note }}<p class="quiet">{{ . }}</p>{{ end }}</div>{{ end }}
+  </div>
+  <p class="campaign-goal">{{ $copy.home.goal }}<span class="green-arrow" aria-hidden="true">↗</span></p>
+</section>
+
+<section class="upcoming-section ruled-section" aria-labelledby="upcoming-title">
+  <div class="section-heading"><h2 id="upcoming-title">{{ $copy.home.upcoming }}</h2><span class="eyebrow">{{ $copy.home.upcomingNote }}</span></div>
+  <ol class="upcoming-list">
+    {{ range $upcoming }}<li><a href="{{ .RelPermalink }}" data-analytics="move_detail_click" data-move="{{ .Params.move_number }}"><span class="eyebrow">MOVE {{ printf "%02d" (int .Params.move_number) }}</span><span class="upcoming-name">{{ .Title }}<small>{{ .Params.summary }}</small></span><span class="upcoming-status">{{ index $copy.status .Params.status }}</span><span class="list-arrow" aria-hidden="true">↗</span></a></li>{{ end }}
+  </ol>
+</section>
+
+<section class="strategy-teaser ruled-section" aria-labelledby="strategy-title">
+  <p class="eyebrow">02 / THE STRATEGY</p>
+  <div class="teaser-content"><h2 id="strategy-title">{{ $copy.home.strategyTitle }}</h2><div><p>{{ $copy.home.strategyBody }}</p><p class="quiet">{{ $copy.home.strategyAreas }}</p><a class="text-link" href="{{ .RelPermalink }}strategy/">{{ $copy.ui.strategy }} <span aria-hidden="true">↗</span></a></div></div>
+</section>
+
+<section class="lab-teaser ruled-section" aria-labelledby="lab-title">
+  <div class="section-heading"><p class="eyebrow">03 / THE AI LAB</p><span class="eyebrow">{{ $copy.lab.status }}</span></div>
+  <div class="teaser-content"><h2 id="lab-title">{{ $copy.home.labTitle }}</h2><div><p>{{ $copy.home.labBody }}</p><a class="text-link" href="{{ .RelPermalink }}lab/">{{ $copy.ui.lab }} <span aria-hidden="true">↗</span></a></div></div>
+  <ol class="workflow-strip" aria-label="{{ $copy.lab.workflowLabel }}">{{ range $i, $step := $copy.lab.steps }}<li><span class="eyebrow">{{ printf "%02d" (add $i 1) }}</span><span>{{ $step.name }}</span><span aria-hidden="true">{{ if lt $i 6 }}→{{ else }}↺{{ end }}</span></li>{{ end }}</ol>
+</section>
+{{ end }}

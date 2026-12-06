@@ -1,0 +1,15 @@
+{{ $p := .page }}
+{{ $copy := .copy }}
+<figure class="video-figure">
+  <div class="video-stage" data-video-player data-move="{{ $p.Params.move_number }}" data-error="{{ $copy.ui.videoError }}">
+    <img class="video-poster" src="{{ $p.Params.cover | relURL }}" alt="{{ $p.Params.cover_alt }}" width="720" height="1280" {{ if .eager }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>
+    <video hidden controls playsinline preload="none" data-src="{{ $p.Params.video | relURL }}" poster="{{ $p.Params.cover | relURL }}" width="1080" height="1920" aria-label="MOVE {{ printf "%02d" (int $p.Params.move_number) }} — {{ $p.Title }}">
+      {{ range $p.Params.captions }}<track kind="captions" src="{{ .src | relURL }}" srclang="{{ .lang }}" label="{{ .label }}"{{ if eq $p.Site.Language.Lang .lang }} default{{ end }}>{{ end }}
+      {{ $copy.ui.videoFallback }}
+    </video>
+    <button class="play-button" type="button" aria-label="{{ $copy.ui.play }} {{ $p.Params.duration }} — MOVE {{ printf "%02d" (int $p.Params.move_number) }}" data-play><span class="play-icon" aria-hidden="true">▶</span><span>{{ $copy.ui.play }}</span><span class="play-duration">{{ $p.Params.duration }}</span></button>
+  </div>
+  <figcaption><span>9:16 / {{ $p.Params.duration }} / {{ index $copy.status $p.Params.status }}</span><a href="{{ $p.Params.video | relURL }}" data-analytics="video_open" data-move="{{ $p.Params.move_number }}">{{ $copy.ui.openVideo }} ↗</a></figcaption>
+  <p class="media-error" role="status" hidden></p>
+  <noscript><p>{{ $copy.ui.noScript }} <a href="{{ $p.Params.video | relURL }}">{{ $copy.ui.openVideo }}</a></p></noscript>
+</figure>

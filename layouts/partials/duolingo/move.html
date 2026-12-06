@@ -1,0 +1,42 @@
+{{ $p := .page }}{{ $copy := .copy }}
+<a class="back-link" href="{{ "duolingo/" | relLangURL }}#work">← {{ $copy.ui.allMoves }}</a>
+<article class="case-study">
+  <div class="case-hero{{ if not $p.Params.video }} case-hero--concept{{ end }}">
+    <header class="case-header">
+      <div class="move-meta"><p class="eyebrow">#DuoToMove / MOVE {{ printf "%02d" (int $p.Params.move_number) }}</p><span class="status"><span aria-hidden="true"></span>{{ index $copy.status $p.Params.status }}</span></div>
+      <h1>{{ $p.Title }}</h1>
+      <p class="case-deck">{{ $p.Params.summary }}</p>
+      <dl class="case-facts"><div><dt>{{ $copy.case.role }}</dt><dd>{{ $p.Params.role }}</dd></div><div><dt>{{ $copy.case.objective }}</dt><dd>{{ $p.Params.objective }}</dd></div><div><dt>{{ $copy.case.status }}</dt><dd>{{ $p.Params.status_note }}</dd></div></dl>
+    </header>
+    {{ if $p.Params.video }}
+      {{ partial "duolingo/video.html" (dict "page" $p "copy" $copy "eager" true) }}
+    {{ else }}
+      <aside class="concept-note"><p class="eyebrow">{{ $copy.case.conceptLabel }}</p><h2>{{ $copy.case.conceptTitle }}</h2><p>{{ $copy.case.conceptBody }}</p><a class="text-link" href="{{ "duolingo/" | relLangURL }}#work">{{ $copy.case.watchProduced }} ↗</a></aside>
+    {{ end }}
+    <div class="case-thinking">
+      <section><h2 class="eyebrow">{{ $copy.case.challenge }}</h2><p>{{ $p.Params.challenge }}</p></section>
+      <section><h2 class="eyebrow">{{ $copy.case.insight }}</h2><p>{{ $p.Params.insight }}</p><p class="quiet">{{ $copy.case.hypothesis }}</p></section>
+      <section><h2 class="eyebrow">{{ $copy.case.idea }}</h2><p class="case-idea">{{ $p.Params.idea }}</p></section>
+    </div>
+  </div>
+
+  <section class="case-execution ruled-section" aria-labelledby="execution-title">
+    <div class="section-heading"><h2 id="execution-title">{{ if $p.Params.video }}{{ $copy.case.execution }}{{ else }}{{ $copy.case.proposedExecution }}{{ end }}</h2><span class="eyebrow">{{ $p.Params.execution_label }}</span></div>
+    <div class="execution-steps">{{ range $i, $step := $p.Params.execution }}<section><span class="step-number">{{ printf "%02d" (add $i 1) }}.</span><div><h3>{{ .title }}</h3><p>{{ .body }}</p></div></section>{{ end }}</div>
+    {{ with $p.Params.stills }}<div class="execution-stills">{{ range . }}<figure><img src="{{ .src | relURL }}" alt="{{ .alt }}" width="540" height="960" loading="lazy"><figcaption>{{ .caption }}</figcaption></figure>{{ end }}</div><p class="quiet">{{ $copy.case.stillsNote }}</p>{{ end }}
+    {{ with $p.Params.transcript }}<details class="transcript"><summary>{{ $copy.case.transcript }}</summary><p>{{ . }}</p></details>{{ end }}
+  </section>
+
+  <section class="results-section ruled-section" aria-labelledby="results-title">
+    <div class="section-heading"><h2 id="results-title">{{ $copy.case.results }}</h2><span class="eyebrow">{{ index $copy.status $p.Params.status }}</span></div>
+    <div class="editorial-columns"><div><h3>{{ $copy.case.soFar }}</h3><p>{{ $p.Params.results_summary }}</p>{{ with $p.Params.results }}<dl class="results-metrics">{{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}</dl>{{ end }}{{ with $p.Params.published_at }}<p>{{ $copy.case.publishedAt }} {{ . }}</p>{{ end }}{{ with $p.Params.measured_at }}<p>{{ $copy.case.measuredAt }} {{ . }}</p>{{ end }}{{ with $p.Params.distribution }}<ul class="source-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer" data-analytics="social_link_click">{{ .label }} ↗</a></li>{{ end }}</ul>{{ end }}</div><div><h3>{{ $copy.case.learning }}</h3><p>{{ $p.Params.learnings }}</p><h3>{{ $copy.case.nextExperiment }}</h3><p>{{ $p.Params.next_experiment }}</p></div></div>
+    <p class="measurement-note">{{ $copy.case.measurementNote }}</p>
+  </section>
+
+  {{ with $p.Params.sources }}<section class="sources-section ruled-section"><h2>{{ $copy.case.sources }}</h2><p class="quiet">{{ $p.Params.source_note }}</p><ul class="source-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} ↗</a></li>{{ end }}</ul></section>{{ end }}
+  <p class="hashtags">{{ range $p.Params.hashtags }}<span>{{ . }}</span>{{ end }}</p>
+</article>
+{{ $moves := sort (where (where $p.Site.RegularPages "Type" "duolingo") "Params.page_kind" "move") "Params.move_number" }}
+{{ $next := index $moves 0 }}
+{{ range $moves }}{{ if eq (int .Params.move_number) (add (int $p.Params.move_number) 1) }}{{ $next = . }}{{ end }}{{ end }}
+<a class="next-move" href="{{ $next.RelPermalink }}" data-analytics="move_detail_click" data-move="{{ $next.Params.move_number }}"><span class="eyebrow">{{ $copy.case.nextMove }} / MOVE {{ printf "%02d" (int $next.Params.move_number) }}</span><span>{{ $next.Title }} <span aria-hidden="true">→</span></span></a>

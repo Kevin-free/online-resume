@@ -1,0 +1,357 @@
+{
+  "nav": {
+    "home": "Home",
+    "work": "Work",
+    "strategy": "Strategy",
+    "lab": "AI Lab",
+    "about": "About"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "navigation": "Main navigation",
+    "resume": "Online résumé",
+    "contact": "Get in touch",
+    "top": "Back to top",
+    "case": "Explore the move",
+    "strategy": "Read the strategy",
+    "lab": "Inside the lab",
+    "allMoves": "All moves",
+    "play": "Play the move",
+    "openVideo": "Open video",
+    "videoCaption": "9:16 / 0:07 / Production edit",
+    "videoError": "Playback could not start. Try the native controls or use “Open video”.",
+    "videoFallback": "Your browser does not support this video.",
+    "noScript": "JavaScript is off. Watch the video in your browser:"
+  },
+  "status": {
+    "Concept": "Concept",
+    "In Production": "In Production",
+    "Ready to Publish": "Ready to Publish",
+    "Published": "Published"
+  },
+  "home": {
+    "independent": "An independent portfolio by Kevin",
+    "slogan": "Every trend is a new move.",
+    "disciplines": "Product Marketing · Creative Strategy · AI",
+    "moves": "The Moves",
+    "workNote": "01 production edit / more moves in mind",
+    "productionNote": "An unpublished creative experiment. A real edit, with the release and audience test still ahead.",
+    "ideaTitle": "Culture is the opening move.",
+    "story": [
+      {
+        "label": "The challenge",
+        "text": "How might chess feel relevant, fun, and approachable to someone who has never considered playing?"
+      },
+      {
+        "label": "The insight",
+        "text": "People may skip chess content. Humor and cultural moments could give them a reason to stop.",
+        "note": "A working hypothesis, to be tested with audience research and creative experiments."
+      },
+      {
+        "label": "The idea",
+        "text": "Turn every trend into a chess move.",
+        "note": "Connect internet culture with a small, playful invitation to learn."
+      }
+    ],
+    "goal": "From scrolling to playing.",
+    "upcoming": "Upcoming Moves",
+    "upcomingNote": "Creative directions / not produced",
+    "strategyTitle": "Make the first move feel easy.",
+    "strategyBody": "Start with something familiar. Spark curiosity. Then make the product benefit clear: a friendly way to learn chess, one small move at a time.",
+    "strategyAreas": "Consumer insight · Positioning · GTM · Acquisition · Activation · Engagement",
+    "labTitle": "A system, not just a video.",
+    "labBody": "AI helps make the work. Human judgment decides what is worth making. A repeatable process connects cultural signals, creative production, and learning."
+  },
+  "about": {
+    "label": "BEHIND THE MOVES / KEVIN",
+    "title": "Strategy × Creativity × AI × Growth",
+    "body": "An AI builder exploring product marketing through hands-on creative work. I bring product thinking, AI production, and independent development into the same process."
+  },
+  "disclaimer": "#DuoToMove is an independent product marketing portfolio created by Kevin. It is not affiliated with or endorsed by Duolingo.",
+  "case": {
+    "role": "My role / project scope",
+    "objective": "Marketing objective",
+    "status": "Campaign status",
+    "challenge": "Challenge",
+    "insight": "Insight",
+    "idea": "Big idea",
+    "hypothesis": "Creative hypothesis. No audience research finding is claimed.",
+    "execution": "How the move was made.",
+    "proposedExecution": "How this move could work.",
+    "results": "Results & learnings",
+    "soFar": "What exists today",
+    "learning": "What the work teaches us",
+    "nextExperiment": "Next experiment",
+    "measurementNote": "Portfolio visits and social engagement are separate from product acquisition. Installs, activation, and retention require Duolingo-owned data; none is claimed here.",
+    "nextMove": "Next move",
+    "sources": "Sources & production notes",
+    "stillsNote": "Actual frames from the production edit. The sequence shows the hook, reveal, and reversal.",
+    "transcript": "Read the video transcript",
+    "conceptLabel": "CONCEPT / NOT PRODUCED",
+    "conceptTitle": "A move in the making.",
+    "conceptBody": "This is a proposed creative direction. No video, campaign release, or performance result exists for this MOVE yet.",
+    "watchProduced": "Watch the production edit",
+    "publishedAt": "Published:",
+    "measuredAt": "Measured:"
+  },
+  "strategy": {
+    "title": "The Strategy Behind #DuoToMove",
+    "deck": "Make chess culturally interesting before asking people to become chess players.",
+    "note": "An independent strategy proposal. Public product facts are sourced below. Audience priorities, messaging, channels, and experiments remain hypotheses.",
+    "productTitle": "Start with the product.",
+    "productBody": "Duolingo Chess makes a complex game approachable through guided, interactive practice.",
+    "productPoints": [
+      "Begin with how each piece moves; build toward tactics through a scaffolded curriculum.",
+      "Learn by solving puzzles and playing matches with Oscar as a chess tutor.",
+      "Use bite-sized, gamified lessons to make practice feel manageable."
+    ],
+    "productSource": "Source: Duolingo’s official Chess introduction",
+    "audienceTitle": "A first audience, not a final answer.",
+    "audienceBody": "China is the initial research focus. Young adult short-video viewers are a proposed starting segment, rather than a validated market opportunity.",
+    "audiences": [
+      {
+        "title": "01 / The curious non-player",
+        "body": "An exploratory 18–30 segment who enjoys culture and comedy but has little chess experience. Lead with a recognizable situation, then one understandable move.",
+        "test": "Validate: does the joke create product curiosity, or only entertainment?"
+      },
+      {
+        "title": "02 / The existing Duolingo learner",
+        "body": "People who already know the characters and learning format. Introduce Chess as another small learning ritual.",
+        "test": "Validate: do they know Chess exists, and can they find a first lesson?"
+      },
+      {
+        "title": "03 / The social challenger",
+        "body": "People drawn to friendly competition and shareable challenges. Invite them to solve a simple position before escalating difficulty.",
+        "test": "Validate: does a playful challenge reduce or increase beginner anxiety?"
+      }
+    ],
+    "researchPlan": "Research plan: recruit 5–8 non-players for exploratory interviews and first-lesson observations; code comments for confusion and curiosity. No interviews have been conducted for this portfolio. Check regional availability and platform access before any China-market launch.",
+    "competitorTitle": "Compete for a first step.",
+    "competitorIntro": "Public product pages establish the baseline. The strategic implications are my interpretation; beginner education is not unique to Duolingo.",
+    "competitorHeaders": [
+      "Product",
+      "Public offering",
+      "Implication for this project"
+    ],
+    "competitors": [
+      {
+        "name": "Duolingo Chess",
+        "url": "https://blog.duolingo.com/chess-course/",
+        "offer": "Guided puzzles, Oscar, and bite-sized lessons.",
+        "implication": "Lead with a familiar learning experience and approachable tone."
+      },
+      {
+        "name": "Chess.com",
+        "url": "https://www.chess.com/lessons",
+        "offer": "A lesson catalogue spanning beginner basics and advanced themes.",
+        "implication": "Show a specific entry experience instead of claiming exclusive beginner access."
+      },
+      {
+        "name": "Lichess",
+        "url": "https://lichess.org/learn",
+        "offer": "Interactive chess basics, practice, puzzles, and study tools.",
+        "implication": "Culture and character may help earn attention; learning claims still need proof."
+      }
+    ],
+    "positioningTitle": "A clear invitation.",
+    "positioning": "For the chess-curious beginner: a playful first move, with a friendly guide.",
+    "messages": [
+      {
+        "label": "Positioning",
+        "body": "An approachable way to begin learning chess through short, interactive practice."
+      },
+      {
+        "label": "Creative promise",
+        "body": "You already get the joke. Now try the move."
+      },
+      {
+        "label": "Product proof",
+        "body": "Show one real learning action: a guided puzzle, a piece movement, or a small win."
+      },
+      {
+        "label": "Call to action",
+        "body": "Try a first Chess lesson. Any final link and availability must be checked before publishing."
+      }
+    ],
+    "journeyTitle": "From attention to a learning habit.",
+    "journeyNote": "Proposed path / not an observed funnel",
+    "journey": [
+      {
+        "name": "Cultural relevance",
+        "body": "A recognizable moment earns the first pause."
+      },
+      {
+        "name": "Social engagement",
+        "body": "A reveal makes the idea worth reacting to or sharing."
+      },
+      {
+        "name": "Product curiosity",
+        "body": "Make it clear that the playful moment connects to Chess."
+      },
+      {
+        "name": "Product trial",
+        "body": "Offer one clear invitation to a first lesson."
+      },
+      {
+        "name": "Learning habit",
+        "body": "A useful first experience gives a reason to return."
+      }
+    ],
+    "launchTitle": "A small, testable GTM.",
+    "launchIntro": "Proposed channel strategy: start with one Chinese short-video platform, then adapt a proven creative for a second channel. No accounts or placements are claimed.",
+    "launch": [
+      {
+        "name": "Discover / research before distribution",
+        "body": "Compare Douyin and Xiaohongshu audience context through interviews and comment analysis. Treat Bilibili as a possible home for a longer creative breakdown."
+      },
+      {
+        "name": "Acquire / earn a relevant pause",
+        "body": "Test two openings with the same product reveal and CTA. Keep duration, caption treatment, and distribution conditions comparable."
+      },
+      {
+        "name": "Activate / connect the joke to the lesson",
+        "body": "Add an explicit beginner benefit and a verified course link where platform rules allow. Observe first-lesson discovery in research sessions."
+      },
+      {
+        "name": "Engage / give the next move a reason to exist",
+        "body": "Use questions and confusion from real comments to shape the next MOVE. A seven-day learning concept can be tested after a first-lesson message resonates."
+      }
+    ],
+    "experimentTitle": "Learn from the right signals.",
+    "experiments": [
+      {
+        "title": "01 / Trend-led hook vs. chess-led hook",
+        "body": "Hypothesis: a familiar cultural opening earns more qualified attention than an immediate chess explanation. Compare matched variants and inspect product-related comments, not only views.",
+        "measure": "Social data: three-second hold where available, completion rate, shares per view, and product-curiosity comments. Set a decision rule after establishing a baseline; no lift is claimed."
+      },
+      {
+        "title": "02 / A joke alone vs. a clear product invitation",
+        "body": "Hypothesis: showing a first learning action improves intent to try. Keep the creative hook constant and vary the final product cue.",
+        "measure": "Portfolio data: case visits, video starts/completions, and outbound clicks. Social link clicks require platform reporting or a permitted tracked link; a click is not an install."
+      },
+      {
+        "title": "03 / Watch, then try one lesson",
+        "body": "Use opt-in research sessions to see whether non-players can find and understand a first lesson. Record observed friction and self-reported confidence.",
+        "measure": "Research observations can inform activation messaging. In-product lesson completion, repeat learning, and retention require authorized product analytics."
+      }
+    ],
+    "measurementNote": "No campaign has been published for this series. No paid budget, audience results, conversion rate, or product growth is reported. Success criteria and sample sizes must be set before running each experiment.",
+    "sourcesTitle": "Public sources & research boundaries",
+    "sourcesNote": "Reviewed 7 December 2026. Product descriptions summarize public pages. This is desk research; no market-size estimate, proprietary data, or user-study result is presented.",
+    "sources": [
+      {
+        "label": "Duolingo / Official Chess course introduction",
+        "url": "https://blog.duolingo.com/chess-course/"
+      },
+      {
+        "label": "Chess.com / Lessons catalogue",
+        "url": "https://www.chess.com/lessons"
+      },
+      {
+        "label": "Lichess / Learn chess",
+        "url": "https://lichess.org/learn"
+      },
+      {
+        "label": "Duolingo / Design articles (current destination of design.duolingo.com)",
+        "url": "https://blog.duolingo.com/hub/design/"
+      }
+    ]
+  },
+  "lab": {
+    "status": "In Development",
+    "title": "The Engine Behind #DuoToMove",
+    "deck": "A repeatable creative process. AI accelerates production; people own the decisions.",
+    "note": "One real production edit is available. The end-to-end publishing and analysis system is a planned workflow, not a deployed automation.",
+    "workflowLabel": "Proposed creative workflow",
+    "workflowTitle": "From a signal to the next move.",
+    "workflowNote": "Actual artifacts + planned operations",
+    "steps": [
+      {
+        "name": "Discover",
+        "body": "Find a cultural moment with a simple emotional hook. Ask whether it connects naturally to a beginner’s learning experience.",
+        "evidence": "MOVE 01 uses an existing foldable-phone reference. A continuous trend-monitoring system has not been built.",
+        "state": "Manual / planned system"
+      },
+      {
+        "name": "Ideate",
+        "body": "Write the product problem, audience hypothesis, hook, reveal, and intended learning action before generating assets.",
+        "evidence": "A phone reveal and chess reversal form the current creative concept. Audience relevance remains untested.",
+        "state": "Concept in use"
+      },
+      {
+        "name": "Create",
+        "body": "Use AI-assisted assets and controlled composition. Keep the chess position, typography, timing, and audio editable.",
+        "evidence": "Actual artifacts: Remotion compositions, FFmpeg edits, per-frame phone coordinates, caption cues, and a portrait MP4.",
+        "state": "Production artifacts exist"
+      },
+      {
+        "name": "Review",
+        "body": "Check the story, chess accuracy, source provenance, voice treatment, and mobile legibility with human judgment.",
+        "evidence": "Local production checks cover frames, audio timing, and decoding. Release review and third-party rights clearance remain open.",
+        "state": "Technical checks / review open"
+      },
+      {
+        "name": "Publish",
+        "body": "Adapt the caption and CTA for a selected platform, identify the independent creator, and verify the final destination.",
+        "evidence": "No live publication URL has been supplied. Publishing is a manual, planned step.",
+        "state": "Planned"
+      },
+      {
+        "name": "Analyze",
+        "body": "Record the platform, post URL, publication time, measurement window, and available engagement metrics.",
+        "evidence": "No social dataset exists yet. Website events are instrumented separately; a current analytics property is still needed.",
+        "state": "Planned"
+      },
+      {
+        "name": "Iterate",
+        "body": "Turn observed confusion, product curiosity, and creative performance into a specific test for the next MOVE.",
+        "evidence": "No completed audience experiment is claimed. The next hook/CTA comparison is documented in the case study.",
+        "state": "Planned"
+      }
+    ],
+    "exampleTitle": "One real production trail.",
+    "exampleBody": "MOVE 01 connects a phone reveal to a short chess reversal. The current edit contains Chinese on-screen captions, controlled chess compositing, character reactions, and a layered soundtrack.",
+    "exampleLink": "Explore MOVE 01",
+    "evidence": [
+      {
+        "label": "Current edit",
+        "value": "6.807 seconds / 204 frames"
+      },
+      {
+        "label": "Portrait export",
+        "value": "1080 × 1920 / H.264 + AAC"
+      },
+      {
+        "label": "Human control",
+        "value": "Chess, timing, captions, review"
+      },
+      {
+        "label": "Distribution status",
+        "value": "Not published"
+      }
+    ],
+    "costNote": "Total production time and cost were not tracked consistently, so no efficiency gain or cost saving is claimed. A separate Kling experiment has a generation receipt, but it is not evidence of the total cost of this edit.",
+    "promptTitle": "A real production prompt.",
+    "promptNote": "Excerpt / existing asset workflow",
+    "promptIntro": "This excerpt comes from the hand-free phone asset experiment in the production archive. It describes an actual intermediate asset task; it is not presented as the prompt for the entire featured video.",
+    "prompt": "Remove BOTH hands, every finger, wrist and arm, all hand shadows, and the entire studio background. Keep ONLY the same fully open iPhone Duo phone, on real transparent alpha. Preserve exact design, original near-front-on angle, centered position, outer silhouette, two equal landscape halves stacked vertically, black ultra-thin bezel, dark titanium side rail, horizontal fold hinge and subtle metallic highlights. […] Original exact app video will be reinserted afterward.",
+    "promptSource": "Source: chess-replay/public/handfree-phone/anchor-prompt.txt in Kevin’s local production archive. Excerpt reproduced as a process artifact.",
+    "reviewTitle": "The human part stays human.",
+    "review": [
+      "Product truth: distinguish a stylized chess composite from actual in-app footage.",
+      "Chess accuracy: verify the position and legal sequence; a dramatic capture is not automatically a checkmate.",
+      "Creative quality: review pacing, readability, character consistency, and sound on a phone.",
+      "Release readiness: verify source permissions, independent-creator disclosure, platform rules, and every destination link."
+    ],
+    "reviewNote": "The website includes the current production edit for portfolio review. It does not establish official brand approval, third-party permission, or readiness for a social launch.",
+    "nextTitle": "What makes the system repeatable?",
+    "nextBody": "Keep the brief, prompts, production versions, review notes, and experiment record together for every MOVE.",
+    "next": [
+      "Add a lightweight timing and cost log before the next production session.",
+      "Keep a manual release checklist and record the approved final file.",
+      "Attach real publication URLs and dated data exports once experiments run.",
+      "Use learnings to update the brief; add a new MOVE through content files and media."
+    ],
+    "backToWork": "Back to the moves."
+  }
+}

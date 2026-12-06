@@ -1,0 +1,21 @@
+{
+  "source_repository": "Kevin-free/duolingo-chess-marketing (local private production archive)",
+  "source_path": "/Users/freeman/800-project/810-personal/811-ip/811.p20-duolingo-chess-marketing-20261204-/chess-replay/out/iphone-duo-chess-lily-top-duo-bottom-character-voices-cover.mp4",
+  "source_sha256": "8e4b7454277d5975723c4c4040446014a00c988770d037c03f78ae28c61cdd0c",
+  "site_file": "/duolingo/media/move-01.mp4",
+  "site_sha256": "8e4b7454277d5975723c4c4040446014a00c988770d037c03f78ae28c61cdd0c",
+  "status": "In Production",
+  "publishedAt": null,
+  "measuredAt": null,
+  "reused_without_reencoding": true,
+  "poster": "Actual frame 0; resized to 720 × 1280, JPEG",
+  "execution_stills_seconds": [
+    0.8,
+    3.2,
+    4.7
+  ],
+  "duration_seconds": 6.807,
+  "width": 1080,
+  "height": 1920,
+  "note": "Production export exists. No publication, audience results, total production cost, or release approval is claimed."
+}

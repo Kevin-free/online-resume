@@ -1,0 +1,353 @@
+{
+  "nav": {
+    "home": "首页",
+    "work": "作品",
+    "strategy": "策略",
+    "lab": "AI 实验室",
+    "about": "关于"
+  },
+  "ui": {
+    "skip": "跳转到正文",
+    "navigation": "主导航",
+    "resume": "在线简历",
+    "contact": "联系 Kevin",
+    "top": "回到顶部",
+    "case": "查看这一步",
+    "strategy": "阅读完整策略",
+    "lab": "进入实验室",
+    "allMoves": "全部作品",
+    "play": "播放作品",
+    "openVideo": "打开视频",
+    "videoCaption": "9:16 / 0:07 / 制作中版本",
+    "videoError": "暂时无法播放，请尝试原生控制条，或点击「打开视频」。",
+    "videoFallback": "当前浏览器不支持此视频。",
+    "noScript": "JavaScript 已关闭，可直接在浏览器中观看："
+  },
+  "status": {
+    "Concept": "概念阶段",
+    "In Production": "制作中",
+    "Ready to Publish": "待发布",
+    "Published": "已发布"
+  },
+  "home": {
+    "independent": "Kevin 的独立创意作品集",
+    "slogan": "每一个热点，都是一次新的出招。",
+    "disciplines": "产品营销 · 创意策略 · AI",
+    "moves": "The Moves / 作品",
+    "workNote": "1 支制作中视频 / 更多创意待探索",
+    "productionNote": "尚未发布的创意实验。现有真实剪辑，发布审核和受众测试仍待完成。",
+    "ideaTitle": "让文化成为开局。",
+    "story": [
+      {
+        "label": "挑战",
+        "text": "如何让从未考虑过下棋的人，也觉得国际象棋有趣、亲切，与自己有关？"
+      },
+      {
+        "label": "洞察假设",
+        "text": "人们可能不会主动看国际象棋内容，却愿意为幽默、网络文化和热点停留。",
+        "note": "这是待验证的营销假设，需要通过受众研究和创意实验检验。"
+      },
+      {
+        "label": "核心创意",
+        "text": "将每一个流行热点，变成一次国际象棋出招。",
+        "note": "用熟悉的文化情境，发出一个轻松的学习邀请。"
+      }
+    ],
+    "goal": "从刷视频，到开始下棋。",
+    "upcoming": "Upcoming Moves / 下一步",
+    "upcomingNote": "创意方向 / 尚未制作",
+    "strategyTitle": "让第一步，轻松一点。",
+    "strategyBody": "从熟悉的场景出发，激发好奇，再让产品价值变得清晰：用友好的方式，一步步学会下棋。",
+    "strategyAreas": "用户洞察 · 产品定位 · GTM · 获客 · 激活 · 参与",
+    "labTitle": "不止一支视频，更是一套方法。",
+    "labBody": "AI 帮助完成制作，人的判断决定什么值得制作。用可复用的流程，连接文化信号、创意生产与实验复盘。"
+  },
+  "about": {
+    "label": "创意背后 / KEVIN",
+    "title": "策略 × 创意 × AI × 增长",
+    "body": "一名通过实际创作探索产品营销的 AI 开发者。将产品思考、AI 内容制作和独立开发，放进同一条工作流程。"
+  },
+  "disclaimer": "#DuoToMove 是 Kevin 创作的独立产品营销作品集，与多邻国无隶属关系，亦未获其认可或背书。",
+  "case": {
+    "role": "我的角色 / 项目范围",
+    "objective": "营销目标",
+    "status": "作品状态",
+    "challenge": "挑战",
+    "insight": "洞察假设",
+    "idea": "核心创意",
+    "hypothesis": "创意假设，尚未通过用户研究验证。",
+    "execution": "这一步，如何完成。",
+    "proposedExecution": "这一步，可以如何实现。",
+    "results": "成果与复盘",
+    "soFar": "目前真实完成的部分",
+    "learning": "制作带来的认识",
+    "nextExperiment": "下一项实验",
+    "measurementNote": "作品集访问和社媒互动，与产品获客是不同的数据。安装、激活和留存需要多邻国内部数据支持，此处不宣称任何产品增长。",
+    "nextMove": "下一步",
+    "sources": "来源与制作说明",
+    "stillsNote": "均为实际制作视频帧，依次呈现开场、揭示与反转。",
+    "transcript": "阅读视频文字稿",
+    "conceptLabel": "CONCEPT / 尚未制作",
+    "conceptTitle": "下一步，还在构思。",
+    "conceptBody": "这是拟议中的创意方向，尚无成片、正式发布或传播结果。",
+    "watchProduced": "观看现有制作版本",
+    "publishedAt": "发布时间：",
+    "measuredAt": "统计时间："
+  },
+  "strategy": {
+    "title": "#DuoToMove 背后的营销策略",
+    "deck": "先让国际象棋变得与生活有关，再邀请人们成为棋手。",
+    "note": "这是一份独立策略提案。公开产品事实附有来源；受众优先级、文案、渠道与实验仍待验证。",
+    "productTitle": "从产品出发。",
+    "productBody": "多邻国通过有引导的互动练习，让复杂的国际象棋更容易入门。",
+    "productPoints": [
+      "从每枚棋子的走法开始，通过循序渐进的课程学习战术。",
+      "在 Oscar 教练的引导下，通过解题和对局学习。",
+      "以游戏化的短时课程，让日常练习更容易开始。"
+    ],
+    "productSource": "来源：多邻国国际象棋官方介绍",
+    "audienceTitle": "第一批受众，仍待验证。",
+    "audienceBody": "以中国市场为初始研究重点，暂从年轻的短视频用户切入；这不是已经验证的市场机会。",
+    "audiences": [
+      {
+        "title": "01 / 好奇但还没下过棋的人",
+        "body": "探索性关注 18–30 岁、喜爱文化和幽默但缺少棋类经验的人群。先呈现熟悉的情境，再展示一个能看懂的走子。",
+        "test": "待验证：笑点带来了产品好奇，还是只带来了娱乐？"
+      },
+      {
+        "title": "02 / 现有多邻国学习者",
+        "body": "已经熟悉角色和学习方式的人。将国际象棋介绍为另一种轻量的学习习惯。",
+        "test": "待验证：他们知道国际象棋课程吗？能找到第一课吗？"
+      },
+      {
+        "title": "03 / 喜欢社交挑战的人",
+        "body": "被友好竞争与可分享挑战吸引的人。先邀请解一道简单的棋题，再逐步增加难度。",
+        "test": "待验证：轻松的挑战会降低还是增加新手的紧张？"
+      }
+    ],
+    "researchPlan": "研究计划：招募 5–8 位零基础用户，进行探索访谈和首课观察，并分析评论中的困惑与好奇。目前尚未开展相关访谈。在中国市场发布前，还需核对地区可用性与平台访问路径。",
+    "competitorTitle": "争取第一次尝试。",
+    "competitorIntro": "以下基于公开产品页面；策略含义属于个人判断。零基础教学并非多邻国独有。",
+    "competitorHeaders": ["产品", "公开提供的体验", "对本项目的启发"],
+    "competitors": [
+      {
+        "name": "Duolingo Chess",
+        "url": "https://blog.duolingo.com/chess-course/",
+        "offer": "引导式棋题、Oscar 教练与短时课程。",
+        "implication": "突出熟悉的学习方式和亲切的表达。"
+      },
+      {
+        "name": "Chess.com",
+        "url": "https://www.chess.com/lessons",
+        "offer": "从零基础到进阶专题的课程目录。",
+        "implication": "展示具体的入门体验，避免宣称独占新手教学。"
+      },
+      {
+        "name": "Lichess",
+        "url": "https://lichess.org/learn",
+        "offer": "互动基础教学、练习、棋题与研究工具。",
+        "implication": "文化和角色或许能赢得注意，学习价值仍需验证。"
+      }
+    ],
+    "positioningTitle": "清晰的学习邀请。",
+    "positioning": "给对国际象棋好奇的新手：在友好引导下，轻松走出第一步。",
+    "messages": [
+      {
+        "label": "产品定位",
+        "body": "通过简短的互动练习，轻松开始学习国际象棋。"
+      },
+      {
+        "label": "创意承诺",
+        "body": "你已经看懂了笑点，现在试试这一步。"
+      },
+      {
+        "label": "产品证明",
+        "body": "展示一个真实的学习动作：引导式解题、棋子移动或一次小小的胜利。"
+      },
+      {
+        "label": "行动邀请",
+        "body": "尝试第一节国际象棋课。正式发布前，核对最终链接和地区可用性。"
+      }
+    ],
+    "journeyTitle": "从注意力，到学习习惯。",
+    "journeyNote": "拟议路径 / 并非已实现的漏斗",
+    "journey": [
+      {
+        "name": "文化相关性",
+        "body": "用熟悉的情境，让人愿意停一下。"
+      },
+      {
+        "name": "社交互动",
+        "body": "用揭示与反转，让创意值得回应和分享。"
+      },
+      {
+        "name": "产品好奇",
+        "body": "明确呈现，这个有趣的情境与学棋有关。"
+      },
+      {
+        "name": "产品尝试",
+        "body": "发出一个清晰的首课邀请。"
+      },
+      {
+        "name": "学习习惯",
+        "body": "一次有收获的体验，成为再次学习的理由。"
+      }
+    ],
+    "launchTitle": "小规模，可检验的 GTM。",
+    "launchIntro": "拟议渠道策略：先在一个中国短视频平台测试，再将有效的创意适配到第二个渠道。尚无已运营账号或已投放渠道。",
+    "launch": [
+      {
+        "name": "发现 / 先理解，再分发",
+        "body": "通过访谈和评论分析，比较抖音与小红书的受众情境。B 站可作为较长创作复盘内容的候选渠道。"
+      },
+      {
+        "name": "获客 / 赢得相关的停留",
+        "body": "用相同的产品揭示和 CTA，测试两种开场。尽量保持时长、字幕和分发条件一致。"
+      },
+      {
+        "name": "激活 / 从笑点连接到第一课",
+        "body": "补充明确的新手利益点，在平台允许时放置已核验的课程链接。通过研究观察首课发现路径。"
+      },
+      {
+        "name": "参与 / 让下一步有理由发生",
+        "body": "根据真实评论的问题和困惑，决定下一期 MOVE。首课信息验证后，再测试七天学习概念。"
+      }
+    ],
+    "experimentTitle": "从正确的信号学习。",
+    "experiments": [
+      {
+        "title": "01 / 热点开场 vs. 棋类开场",
+        "body": "假设：熟悉的文化开场，能比直接讲棋获得更多相关注意。比较条件相近的两个版本，同时阅读与产品有关的评论。",
+        "measure": "社媒指标：平台可提供的三秒留存、完播率、每次观看的分享率，以及产品好奇类评论。建立基线后制定决策规则，不预设已实现的提升。"
+      },
+      {
+        "title": "02 / 只有笑点 vs. 清晰产品邀请",
+        "body": "假设：呈现一个具体的学习动作，能够提升尝试意愿。保持开场相同，只调整结尾的产品线索。",
+        "measure": "作品集指标：案例访问、视频开始与完成、外链点击。社媒链接点击需依靠平台报告或允许的追踪链接；点击不等于安装。"
+      },
+      {
+        "title": "03 / 看完，再试一课",
+        "body": "通过自愿参与的研究观察，了解零基础用户能否找到并理解第一课。记录实际阻碍与自报信心。",
+        "measure": "研究观察用于优化激活文案。实际课内完成、再次学习和留存，需要授权的产品数据。"
+      }
+    ],
+    "measurementNote": "该系列尚未发布营销实验。不展示投放预算、传播结果、转化率或产品增长；每次实验前都需确定成功标准和样本要求。",
+    "sourcesTitle": "公开来源与研究边界",
+    "sourcesNote": "查阅日期：2026 年 12 月 7 日。产品描述依据公开页面。这是桌面研究，不包含市场规模估计、专有数据或用户实验结论。",
+    "sources": [
+      {
+        "label": "多邻国 / 国际象棋课程官方介绍",
+        "url": "https://blog.duolingo.com/chess-course/"
+      },
+      {
+        "label": "Chess.com / 课程目录",
+        "url": "https://www.chess.com/lessons"
+      },
+      {
+        "label": "Lichess / 国际象棋入门",
+        "url": "https://lichess.org/learn"
+      },
+      {
+        "label": "多邻国 / 设计文章（design.duolingo.com 当前跳转页面）",
+        "url": "https://blog.duolingo.com/hub/design/"
+      }
+    ]
+  },
+  "lab": {
+    "status": "开发中",
+    "title": "#DuoToMove 背后的创作引擎",
+    "deck": "可持续的创作流程。AI 加速制作，人负责判断。",
+    "note": "目前有一支真实制作版本。完整的发布与分析系统仍是规划中的工作流，并非已经部署的自动化系统。",
+    "workflowLabel": "拟议中的创意工作流",
+    "workflowTitle": "从一个信号，到下一次出招。",
+    "workflowNote": "真实制作记录 + 待建设的运营流程",
+    "steps": [
+      {
+        "name": "Discover",
+        "body": "发现带有简单情绪钩子的文化情境，判断它能否自然连接新手的学习体验。",
+        "evidence": "MOVE 01 使用已有折叠手机参考素材；尚未建立持续热点监测系统。",
+        "state": "人工执行 / 系统待建设"
+      },
+      {
+        "name": "Ideate",
+        "body": "先写清产品问题、受众假设、开场、揭示与期望的学习动作，再生成素材。",
+        "evidence": "当前创意由手机展开和棋局反转组成；受众相关性尚未验证。",
+        "state": "已有创意实践"
+      },
+      {
+        "name": "Create",
+        "body": "结合 AI 辅助素材与可控合成，保留棋局、排版、时序与声音的可编辑性。",
+        "evidence": "实际材料包括 Remotion 工程、FFmpeg 剪辑、逐帧手机坐标、字幕时间点和竖屏 MP4。",
+        "state": "已有制作材料"
+      },
+      {
+        "name": "Review",
+        "body": "由人审核叙事、棋局准确性、素材来源、声音处理和手机可读性。",
+        "evidence": "本地制作检查涉及帧、音频时序和解码；发布审核与第三方素材授权仍待完成。",
+        "state": "技术检查已有 / 发布审核待完成"
+      },
+      {
+        "name": "Publish",
+        "body": "为选定平台调整文案和 CTA，明确独立创作者身份，并核验最终跳转目的地。",
+        "evidence": "尚无真实发布链接；发布仍是规划中的人工步骤。",
+        "state": "规划中"
+      },
+      {
+        "name": "Analyze",
+        "body": "记录平台、发布链接、发布时间、统计窗口与可取得的互动指标。",
+        "evidence": "尚无社媒数据。网站事件单独埋点，仍需配置有效的分析服务。",
+        "state": "规划中"
+      },
+      {
+        "name": "Iterate",
+        "body": "把实际困惑、产品好奇与创意表现，转化成下一期 MOVE 的明确测试。",
+        "evidence": "尚未完成受众实验；下一步的开场与 CTA 比较已写入案例。",
+        "state": "规划中"
+      }
+    ],
+    "exampleTitle": "一条真实制作路径。",
+    "exampleBody": "MOVE 01 将手机展开与短促的棋局反转连接。当前剪辑包含中文字幕、可控棋局合成、角色反应与分层声音。",
+    "exampleLink": "查看 MOVE 01",
+    "evidence": [
+      {
+        "label": "当前剪辑",
+        "value": "6.807 秒 / 204 帧"
+      },
+      {
+        "label": "竖屏导出",
+        "value": "1080 × 1920 / H.264 + AAC"
+      },
+      {
+        "label": "人工控制",
+        "value": "棋局、时序、字幕、审核"
+      },
+      {
+        "label": "分发状态",
+        "value": "尚未发布"
+      }
+    ],
+    "costNote": "尚未完整记录总制作时间和费用，因此不宣称提效比例或成本节省。独立的 Kling 实验有生成回执，但不能据此推断本片的总成本。",
+    "promptTitle": "一份真实使用的 Prompt。",
+    "promptNote": "已有素材工作流 / 节选",
+    "promptIntro": "以下来自制作档案中的无手手机素材实验，描述的是实际中间素材任务，并非整支精选视频的生成提示词。",
+    "prompt": "Remove BOTH hands, every finger, wrist and arm, all hand shadows, and the entire studio background. Keep ONLY the same fully open iPhone Duo phone, on real transparent alpha. Preserve exact design, original near-front-on angle, centered position, outer silhouette, two equal landscape halves stacked vertically, black ultra-thin bezel, dark titanium side rail, horizontal fold hinge and subtle metallic highlights. […] Original exact app video will be reinserted afterward.",
+    "promptSource": "来源：Kevin 本地制作档案中的 chess-replay/public/handfree-phone/anchor-prompt.txt。作为过程材料节选展示。",
+    "reviewTitle": "人的判断，始终在场。",
+    "review": [
+      "产品真实性：区分风格化的棋局合成与真实应用录屏。",
+      "棋局准确性：核验局面与合法走子，戏剧性的吃子不一定就是将死。",
+      "创意质量：在手机上检查节奏、文字可读性、角色一致性和声音。",
+      "发布条件：核验素材许可、独立创作者声明、平台规则与每个跳转链接。"
+    ],
+    "reviewNote": "本网站提供现有制作版本用于作品集审阅，不代表获得品牌认可、第三方授权或已经适合正式发布。",
+    "nextTitle": "如何让这套方法持续复用？",
+    "nextBody": "每一个 MOVE 都保留 brief、提示词、制作版本、审核意见与实验记录。",
+    "next": [
+      "下一次制作前，开始记录实际耗时与费用。",
+      "保留轻量的人工发布检查清单，记录最终确认的文件。",
+      "实验发布后，补入真实链接和带日期的数据导出。",
+      "用复盘更新 brief；通过内容文件与媒体添加下一个 MOVE。"
+    ],
+    "backToWork": "回到作品。"
+  }
+}

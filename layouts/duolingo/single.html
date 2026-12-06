@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $copy := index hugo.Data.duolingo .Site.Language.Lang }}
+{{ if eq .Params.page_kind "move" }}
+  {{ partial "duolingo/move.html" (dict "page" . "copy" $copy) }}
+{{ else if eq .Params.page_kind "strategy" }}
+  {{ partial "duolingo/strategy.html" (dict "page" . "copy" $copy) }}
+{{ else if eq .Params.page_kind "lab" }}
+  {{ partial "duolingo/lab.html" (dict "page" . "copy" $copy) }}
+{{ end }}
+{{ end }}
