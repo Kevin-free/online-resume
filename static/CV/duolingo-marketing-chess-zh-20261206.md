@@ -2,26 +2,25 @@
 
 **产品营销经理**
 
-|  |  |
-| --- | --- |
-| **出生**：1996.09.12 | **工作经验**：6年（2020.06毕业） |
-| **电话**：15727546130（微信同号） | **学历专业**：九江学院（本科）计算机科学与技术 |
-| **邮箱**：[taokevin1024@gmail.com](mailto:taokevin1024@gmail.com) | **在线简历**：[me.kevintao1024.com](https://me.kevintao1024.com) |
-| **Linktree**：[@kevintao1024](https://linktr.ee/kevintao1024) | **个人博客**：[blog.kevintao1024.com](https://blog.kevintao1024.com) |
+|                                                                   |                                                                                    |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **出生**：1996.09.12                                              | **工作经验**：6年（2020.06毕业）                                                   |
+| **电话**：15727546130（微信同号）                                 | **学历专业**：九江学院（本科）计算机科学与技术                                     |
+| **邮箱**：[taokevin1024@gmail.com](mailto:taokevin1024@gmail.com) | **在线简历**：[me.kevintao1024.com](https://me.kevintao1024.com)                   |
+| **Linktree**：[@kevintao1024](https://linktr.ee/kevintao1024)     | **营销作品**：[me.kevintao1024.com/duolingo](https://me.kevintao1024.com/duolingo) |
 
 ## 专业技能
 
+- **营销创作**：
+- **AI 技术栈**：Agent, AIGC, OpenClaw, Claude, ChatGPT, Mem0, ElevenLabs, Chroma, LangChain
 - **计算机基础**：数据结构和算法，HTTP/HTTPS, TCP/IP, Socket, JSON, Protobuf, Windows, Mac, Linux
 - **计算机语言**：Golang, Python, Node.js, Java, C, C++, Lua, SQL, Shell, HTML, CSS, JavaScript, TypeScript
-- **AI 技术栈**：Agent, AIGC, OpenClaw, Claude, ChatGPT, Mem0, ElevenLabs, Chroma, LangChain
-- **前端技术栈**：微信小程序, React, Next.js, Cocos Creator, Love2d, npm, ES6, Ghost
-- **后端技术栈**：Kratos, FastAPI, Spring, RESTful API, gRPC, Kafka, JWT, MySQL, Redis, PostgreSQL, MongoDB, SQLite, ELK, ClickHouse, Git, DevOps, CI/CD, Nginx, Docker, Kubernetes, AWS, 阿里云
 
 ## 工作经历
 
 ### 美国某科技公司（远程）｜广东-深圳
 
-**AI全栈工程师（偏后端）**｜2024.08-2025.12
+**AI全栈工程师（偏后端）**｜2024.08-至今
 
 - 负责 **AI Agent** 的设计与开发，将 OpenAI、Claude、DeepSeek 等大模型能力封装为标准化 API 服务。
 - 独立完成模块的**设计与开发**，保障系统稳定上线与迭代交付。
@@ -103,4 +102,4 @@
 
 ---
 
-*感谢查看~ 期待合作*
+_感谢查看~ 期待合作_
