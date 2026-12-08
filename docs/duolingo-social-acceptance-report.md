@@ -2,6 +2,8 @@
 
 日期：2026-12-08（Asia/Shanghai）。结果：**通过**。
 
+生产上线后的实测另见 [生产验收记录](duolingo-social-production-acceptance-report.md)。
+
 ## 实现
 
 - `/duolingo/` 与 `/zh/duolingo/`：入口位于 MOVE 01 的案例按钮下方，按国内、海外分组。

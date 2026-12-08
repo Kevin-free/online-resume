@@ -18,6 +18,8 @@ hugo --gc --minify
 
 旧主题会产生 `.Site.Data` 弃用警告，基础构建时已存在；新专题使用 `hugo.Data`。
 
+MOVE 01 社媒入口的上线版本、线上截图与实测结果见 [社媒入口生产验收记录](duolingo-social-production-acceptance-report.md)。
+
 ## 页面与内容
 
 - `content/{en,zh}/duolingo/_index.md`：专题首页元数据。

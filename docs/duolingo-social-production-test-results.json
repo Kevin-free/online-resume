@@ -1,0 +1,1415 @@
+{
+  "status": "PASS",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "source_commit": "7caf6d40f11c41ad38a84710b2da432d7b645736",
+  "deployment": {
+    "project": "resume-ifree",
+    "id": "6b1822a0878c4be4f332c28d",
+    "state": "Published",
+    "build_seconds": 20,
+    "trigger": "Git push to main",
+    "verified_via": "Netlify dashboard",
+    "url": "https://app.netlify.com/projects/resume-ifree/deploys/6b1822a0878c4be4f332c28d"
+  },
+  "http": {
+    "status": "PASS",
+    "commit": "7caf6d40f11c41ad38a84710b2da432d7b645736",
+    "pages": [
+      {
+        "url": "https://me.kevintao1024.com/duolingo/",
+        "status": 200,
+        "resolved": "https://me.kevintao1024.com/duolingo/",
+        "canonical": "https://me.kevintao1024.com/duolingo/",
+        "platforms": 4,
+        "inline_icons": 4,
+        "styles_match_release": true,
+        "scripts_match_release": true,
+        "result": "PASS"
+      },
+      {
+        "url": "https://me.kevintao1024.com/zh/duolingo/",
+        "status": 200,
+        "resolved": "https://me.kevintao1024.com/zh/duolingo/",
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/",
+        "platforms": 4,
+        "inline_icons": 4,
+        "styles_match_release": true,
+        "scripts_match_release": true,
+        "result": "PASS"
+      },
+      {
+        "url": "https://me.kevintao1024.com/duolingo/work/iphone-duo/",
+        "status": 200,
+        "resolved": "https://me.kevintao1024.com/duolingo/work/iphone-duo/",
+        "canonical": "https://me.kevintao1024.com/duolingo/work/iphone-duo/",
+        "platforms": 4,
+        "inline_icons": 4,
+        "styles_match_release": true,
+        "scripts_match_release": true,
+        "result": "PASS"
+      },
+      {
+        "url": "https://me.kevintao1024.com/zh/duolingo/work/iphone-duo/",
+        "status": 200,
+        "resolved": "https://me.kevintao1024.com/zh/duolingo/work/iphone-duo/",
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/work/iphone-duo/",
+        "platforms": 4,
+        "inline_icons": 4,
+        "styles_match_release": true,
+        "scripts_match_release": true,
+        "result": "PASS"
+      },
+      {
+        "url": "https://me.ifree.love/duolingo/",
+        "status": 200,
+        "resolved": "https://me.ifree.love/duolingo/",
+        "canonical": "https://me.kevintao1024.com/duolingo/",
+        "platforms": 4,
+        "inline_icons": 4,
+        "styles_match_release": true,
+        "scripts_match_release": true,
+        "result": "PASS"
+      },
+      {
+        "url": "https://me.ifree.love/zh/duolingo/",
+        "status": 200,
+        "resolved": "https://me.ifree.love/zh/duolingo/",
+        "canonical": "https://me.kevintao1024.com/zh/duolingo/",
+        "platforms": 4,
+        "inline_icons": 4,
+        "styles_match_release": true,
+        "scripts_match_release": true,
+        "result": "PASS"
+      }
+    ],
+    "assets": [
+      {
+        "path": "/duolingo/portfolio.min.66ec6dba8c621298258456767695e784fcdc8858a38f93b590c4dac940ad3703.js",
+        "status": 200,
+        "integrity": "PASS",
+        "bytes": 1795,
+        "result": "PASS"
+      },
+      {
+        "path": "/duolingo/portfolio.min.728f19c9c17dc4d98ad2d33cf663a062c2bc4f0645c65030e860a27092d815e3.css",
+        "status": 200,
+        "integrity": "PASS",
+        "bytes": 28487,
+        "result": "PASS"
+      }
+    ],
+    "failures": []
+  },
+  "browser": {
+    "status": "PASS",
+    "checks": 42,
+    "layoutScenarios": 28,
+    "results": [
+      {
+        "name": "/duolingo/ at 1440×1000",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 1440×1000",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 1440×1000",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 1440×1000",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/ at 1280×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 1280×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 1280×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 1280×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/ at 1024×768",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 1024×768",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 1024×768",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625064626202048,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 1024×768",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625064626202048,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/ at 768×1024",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625024969038392,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 768×1024",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625024969038392,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 768×1024",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625054932177072,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 768×1024",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625054932177072,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/ at 620×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625013732943684,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 620×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625013732943684,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 620×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625013732943684,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 620×900",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625013732943684,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/ at 390×844",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625031389684094,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 390×844",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625031389684094,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 390×844",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625031389684094,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 390×844",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625031389684094,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/ at 320×740",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/ at 320×740",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/duolingo/work/iphone-duo/ at 320×740",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 170,
+              "height": 44
+            },
+            {
+              "width": 143.796875,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "/zh/duolingo/work/iphone-duo/ at 320×740",
+        "status": "PASS",
+        "evidence": {
+          "modules": 1,
+          "platforms": [
+            "wechat-channels",
+            "xiaohongshu",
+            "x",
+            "tiktok"
+          ],
+          "groups": [
+            2,
+            2
+          ],
+          "exactURLs": true,
+          "secureNewTab": true,
+          "icons": 4,
+          "targets": [
+            {
+              "width": 134,
+              "height": 44
+            },
+            {
+              "width": 110,
+              "height": 44
+            },
+            {
+              "width": 127.3203125,
+              "height": 44
+            },
+            {
+              "width": 108.453125,
+              "height": 44
+            }
+          ],
+          "offscreen": false,
+          "overlap": false,
+          "overflow": 0,
+          "videoRatio": 0.5625049046535353,
+          "mp4Requests": 0
+        }
+      },
+      {
+        "name": "Chinese labels and platform names",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Keyboard focus: xiaohongshu",
+        "status": "PASS",
+        "evidence": {
+          "platform": "xiaohongshu",
+          "outline": "2px",
+          "visible": true
+        }
+      },
+      {
+        "name": "Keyboard focus: x",
+        "status": "PASS",
+        "evidence": {
+          "platform": "x",
+          "outline": "2px",
+          "visible": true
+        }
+      },
+      {
+        "name": "Keyboard focus: tiktok",
+        "status": "PASS",
+        "evidence": {
+          "platform": "tiktok",
+          "outline": "2px",
+          "visible": true
+        }
+      },
+      {
+        "name": "New tab opens exact wechat-channels URL without opener",
+        "status": "PASS",
+        "evidence": {
+          "url": "https://weixin.qq.com/sph/AuXVTnR6o"
+        }
+      },
+      {
+        "name": "New tab opens exact xiaohongshu URL without opener",
+        "status": "PASS",
+        "evidence": {
+          "url": "https://www.xiaohongshu.com/discovery/item/6b16ce7e000000002a00fa79?source=webshare&xhsshare=pc_web&xsec_token=ABy2ADJZ3aT1hS_EjPds7azwPGLSy9iFM5xa0ZN3c1JFI=&xsec_source=pc_share"
+        }
+      },
+      {
+        "name": "New tab opens exact x URL without opener",
+        "status": "PASS",
+        "evidence": {
+          "url": "https://x.com/kevintao1024/status/2129959097210638442"
+        }
+      },
+      {
+        "name": "New tab opens exact tiktok URL without opener",
+        "status": "PASS",
+        "evidence": {
+          "url": "https://www.tiktok.com/@kevintao1024/video/7716588733860039956"
+        }
+      },
+      {
+        "name": "Four outbound clicks retain MOVE 01 analytics",
+        "status": "PASS",
+        "evidence": {
+          "outbound": [
+            "https://weixin.qq.com/sph/AuXVTnR6o",
+            "https://www.xiaohongshu.com/discovery/item/6b16ce7e000000002a00fa79?source=webshare&xhsshare=pc_web&xsec_token=ABy2ADJZ3aT1hS_EjPds7azwPGLSy9iFM5xa0ZN3c1JFI=&xsec_source=pc_share",
+            "https://x.com/kevintao1024/status/2129959097210638442",
+            "https://www.tiktok.com/@kevintao1024/video/7716588733860039956"
+          ]
+        }
+      },
+      {
+        "name": "Existing video still plays with native controls",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Language switch preserves social module",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "Unshared concept MOVE has no platform module",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "All platform links and icons work without JavaScript",
+        "status": "PASS",
+        "evidence": {}
+      },
+      {
+        "name": "No browser exceptions, console errors, or failed local assets",
+        "status": "PASS",
+        "evidence": {
+          "errors": []
+        }
+      }
+    ]
+  },
+  "external_destination_scope": "The four target requests were intercepted after real new-tab activation to verify exact navigation URLs and opener isolation. Platform login and video playback on third-party sites were not tested."
+}
