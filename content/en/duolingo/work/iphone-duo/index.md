@@ -12,9 +12,35 @@
   "duration": "0:07",
   "cover_alt": "Actual first frame: a speculative folding phone with a chessboard and Duo, under Chinese reversal captions.",
   "role": "Creative concept · AI-assisted production · Editing",
-  "status_note": "In Production. A real edit exists; it has not been published.",
+  "status_note": "Production edit shared on social; further creative testing is planned.",
   "execution_label": "ACTUAL PRODUCTION PROCESS",
-  "results_summary": "One 1080 × 1920 production edit, caption cues, intermediate compositions, and local verification records exist. There is no publication link or audience dataset to report.",
+  "results_summary": "One 1080 × 1920 production edit, caption cues, intermediate compositions, and local verification records exist. The edit has been shared on WeChat Channels, Xiaohongshu, X and TikTok. No audience metrics are reported yet.",
+  "distribution": [
+    {
+      "platform": "wechat-channels",
+      "region": "china",
+      "label": "WeChat Channels",
+      "url": "https://weixin.qq.com/sph/AuXVTnR6o"
+    },
+    {
+      "platform": "xiaohongshu",
+      "region": "china",
+      "label": "Xiaohongshu",
+      "url": "https://www.xiaohongshu.com/discovery/item/6b16ce7e000000002a00fa79?source=webshare&xhsshare=pc_web&xsec_token=ABy2ADJZ3aT1hS_EjPds7azwPGLSy9iFM5xa0ZN3c1JFI=&xsec_source=pc_share"
+    },
+    {
+      "platform": "x",
+      "region": "global",
+      "label": "X / Twitter",
+      "url": "https://x.com/kevintao1024/status/2129959097210638442"
+    },
+    {
+      "platform": "tiktok",
+      "region": "global",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@kevintao1024/video/7716588733860039956"
+    }
+  ],
   "source_note": "“iPhone Duo” is a speculative creative device, not an announced Apple product or an official collaboration. The board is a stylized composite. Existing character-audio excerpts have traceable sources; release permissions and final review remain open.",
   "hashtags": [
     "#DuoToMove",
@@ -54,8 +80,8 @@
       "body": "Build a 6.807-second portrait edit with Chinese on-screen captions, a reversal, character audio excerpts, music, and timed effects. This is the existing production export."
     },
     {
-      "title": "Distribution / next step",
-      "body": "Complete release review, add a verified product CTA, and test two opening hooks on one platform. No social release has taken place."
+      "title": "Distribution / next test",
+      "body": "Shared on WeChat Channels, Xiaohongshu, X and TikTok. Next: add a verified product CTA and compare two opening hooks."
     }
   ],
   "learnings": "The production workflow separates the chess sequence from the visual reveal. The next version needs to test whether viewers understand both the reversal and the connection to learning chess.",

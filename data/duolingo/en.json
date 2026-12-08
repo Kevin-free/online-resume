@@ -23,6 +23,12 @@
     "videoFallback": "Your browser does not support this video.",
     "noScript": "JavaScript is off. Watch the video in your browser:"
   },
+  "social": {
+    "title": "Watch on social",
+    "china": "China",
+    "global": "Global",
+    "newTab": "opens in a new tab"
+  },
   "status": {
     "Concept": "Concept",
     "In Production": "In Production",
@@ -35,7 +41,7 @@
     "disciplines": "Product Marketing · Creative Strategy · AI",
     "moves": "The Moves",
     "workNote": "01 production edit / more moves in mind",
-    "productionNote": "An unpublished creative experiment. A real edit, with the release and audience test still ahead.",
+    "productionNote": "An independent creative experiment, telling a chess story through internet culture.",
     "ideaTitle": "Culture is the opening move.",
     "story": [
       {

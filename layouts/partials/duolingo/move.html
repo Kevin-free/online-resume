@@ -7,6 +7,7 @@
       <h1>{{ $p.Title }}</h1>
       <p class="case-deck">{{ $p.Params.summary }}</p>
       <dl class="case-facts"><div><dt>{{ $copy.case.role }}</dt><dd>{{ $p.Params.role }}</dd></div><div><dt>{{ $copy.case.objective }}</dt><dd>{{ $p.Params.objective }}</dd></div><div><dt>{{ $copy.case.status }}</dt><dd>{{ $p.Params.status_note }}</dd></div></dl>
+      {{ partial "duolingo/social.html" (dict "page" $p "copy" $copy) }}
     </header>
     {{ if $p.Params.video }}
       {{ partial "duolingo/video.html" (dict "page" $p "copy" $copy "eager" true) }}
@@ -29,7 +30,7 @@
 
   <section class="results-section ruled-section" aria-labelledby="results-title">
     <div class="section-heading"><h2 id="results-title">{{ $copy.case.results }}</h2><span class="eyebrow">{{ index $copy.status $p.Params.status }}</span></div>
-    <div class="editorial-columns"><div><h3>{{ $copy.case.soFar }}</h3><p>{{ $p.Params.results_summary }}</p>{{ with $p.Params.results }}<dl class="results-metrics">{{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}</dl>{{ end }}{{ with $p.Params.published_at }}<p>{{ $copy.case.publishedAt }} {{ . }}</p>{{ end }}{{ with $p.Params.measured_at }}<p>{{ $copy.case.measuredAt }} {{ . }}</p>{{ end }}{{ with $p.Params.distribution }}<ul class="source-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer" data-analytics="social_link_click">{{ .label }} ↗</a></li>{{ end }}</ul>{{ end }}</div><div><h3>{{ $copy.case.learning }}</h3><p>{{ $p.Params.learnings }}</p><h3>{{ $copy.case.nextExperiment }}</h3><p>{{ $p.Params.next_experiment }}</p></div></div>
+    <div class="editorial-columns"><div><h3>{{ $copy.case.soFar }}</h3><p>{{ $p.Params.results_summary }}</p>{{ with $p.Params.results }}<dl class="results-metrics">{{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}</dl>{{ end }}{{ with $p.Params.published_at }}<p>{{ $copy.case.publishedAt }} {{ . }}</p>{{ end }}{{ with $p.Params.measured_at }}<p>{{ $copy.case.measuredAt }} {{ . }}</p>{{ end }}</div><div><h3>{{ $copy.case.learning }}</h3><p>{{ $p.Params.learnings }}</p><h3>{{ $copy.case.nextExperiment }}</h3><p>{{ $p.Params.next_experiment }}</p></div></div>
     <p class="measurement-note">{{ $copy.case.measurementNote }}</p>
   </section>
 

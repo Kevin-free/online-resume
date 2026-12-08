@@ -1,0 +1,25 @@
+{{ $p := .page }}{{ $copy := .copy }}
+{{ with $p.Params.distribution }}
+  {{ $links := . }}
+  <section class="social-links" aria-label="{{ $copy.social.title }} — MOVE {{ printf "%02d" (int $p.Params.move_number) }}">
+    <p class="eyebrow social-links-title">{{ $copy.social.title }}</p>
+    <div class="social-groups">
+      {{ range slice (dict "id" "china" "label" $copy.social.china "symbol" "🇨🇳") (dict "id" "global" "label" $copy.social.global "symbol" "🌎") }}
+        {{ $group := . }}
+        {{ with where $links "region" $group.id }}
+          <div class="social-group">
+            <p class="social-region"><span aria-hidden="true">{{ $group.symbol }}</span> {{ $group.label }}</p>
+            <ul class="social-platforms">
+              {{ range . }}
+                <li><a class="social-platform social-platform--{{ .platform }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer" data-analytics="social_link_click" data-platform="{{ .platform }}" data-move="{{ $p.Params.move_number }}">
+                  {{ with resources.Get (printf "duolingo/icons/%s.svg" .platform) }}{{ .Content | safeHTML }}{{ end }}
+                  <span>{{ .label }}</span><span class="social-arrow" aria-hidden="true">↗</span><span class="sr-only"> — {{ $copy.social.newTab }}</span>
+                </a></li>
+              {{ end }}
+            </ul>
+          </div>
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

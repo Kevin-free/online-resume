@@ -12,9 +12,35 @@
   "duration": "0:07",
   "cover_alt": "实际首帧：带有棋盘和 Duo 的假想折叠手机，以及中文反转字幕。",
   "role": "创意概念 · AI 辅助制作 · 剪辑",
-  "status_note": "制作中。已有真实剪辑，尚未正式发布。",
+  "status_note": "制作中版本，已在社交平台分享，后续将继续测试创意。",
   "execution_label": "实际制作过程",
-  "results_summary": "已有一支 1080 × 1920 制作视频、字幕时间点、中间合成文件和本地检查记录。尚无发布链接或可报告的受众数据。",
+  "results_summary": "已有一支 1080 × 1920 制作视频、字幕时间点、中间合成文件和本地检查记录。现已分享至微信视频号、小红书、X 和 TikTok；暂无可报告的受众数据。",
+  "distribution": [
+    {
+      "platform": "wechat-channels",
+      "region": "china",
+      "label": "微信视频号",
+      "url": "https://weixin.qq.com/sph/AuXVTnR6o"
+    },
+    {
+      "platform": "xiaohongshu",
+      "region": "china",
+      "label": "小红书",
+      "url": "https://www.xiaohongshu.com/discovery/item/6b16ce7e000000002a00fa79?source=webshare&xhsshare=pc_web&xsec_token=ABy2ADJZ3aT1hS_EjPds7azwPGLSy9iFM5xa0ZN3c1JFI=&xsec_source=pc_share"
+    },
+    {
+      "platform": "x",
+      "region": "global",
+      "label": "X / Twitter",
+      "url": "https://x.com/kevintao1024/status/2129959097210638442"
+    },
+    {
+      "platform": "tiktok",
+      "region": "global",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@kevintao1024/video/7716588733860039956"
+    }
+  ],
   "source_note": "「iPhone Duo」是假想创意装置，不代表 Apple 已发布产品或官方合作。棋盘为风格化合成；现有角色音频节选可追溯来源，但发布许可与最终审核仍待完成。",
   "hashtags": [
     "#DuoToMove",
@@ -54,8 +80,8 @@
       "body": "现有 6.807 秒竖屏剪辑，包含中文字幕、剧情反转、角色音频节选、音乐与定时音效。"
     },
     {
-      "title": "分发 / 下一步",
-      "body": "完成发布审核，加入已核验的产品 CTA，再于一个平台测试两种开场。目前没有正式发布。"
+      "title": "分发 / 下一项测试",
+      "body": "已分享至微信视频号、小红书、X 与 TikTok。下一步：加入已核验的产品 CTA，并比较两种开场。"
     }
   ],
   "learnings": "制作流程将棋局与视觉揭示分开控制。下一版需要验证：观众是否既看懂了反转，也理解它与学棋的关联。",

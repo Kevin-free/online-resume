@@ -23,6 +23,12 @@
     "videoFallback": "当前浏览器不支持此视频。",
     "noScript": "JavaScript 已关闭，可直接在浏览器中观看："
   },
+  "social": {
+    "title": "社交平台观看",
+    "china": "国内平台",
+    "global": "海外平台",
+    "newTab": "在新标签页打开"
+  },
   "status": {
     "Concept": "概念阶段",
     "In Production": "制作中",
@@ -35,7 +41,7 @@
     "disciplines": "产品营销 · 创意策略 · AI",
     "moves": "The Moves / 作品",
     "workNote": "1 支制作中视频 / 更多创意待探索",
-    "productionNote": "尚未发布的创意实验。现有真实剪辑，发布审核和受众测试仍待完成。",
+    "productionNote": "一支独立创意实验，用熟悉的网络文化讲述棋局反转。",
     "ideaTitle": "让文化成为开局。",
     "story": [
       {

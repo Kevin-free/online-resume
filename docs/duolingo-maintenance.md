@@ -38,13 +38,15 @@ hugo --gc --minify
 4. 没有视频时，`video`、`cover`、`duration` 设为空字符串。首页会自动将其列入文字版 Upcoming Moves，不显示虚假封面。
 5. 有真实视频时，加入本地媒体，填写 `video`、`cover`、`cover_alt`、`duration`、`captions`；9:16 视频完整显示。非首个作品封面延迟加载；所有 MP4 均点击后才加载。
 6. 更新实际 `execution`、`stills`、`transcript`、`results_summary`、`learnings`、`next_experiment`、`sources` 和 `source_note`。没有发生的操作应明确写成拟议步骤。
-7. 已发布时才加入 `published_at` 和 `distribution: [{label, url}]`。有真实统计时再加 `measured_at` 与 `results: [{label, value}]`，同时在正文注明平台与统计口径。
+7. 有实际社媒链接时，加入 `distribution: [{platform, region, label, url}]`。`platform` 对应 `assets/duolingo/icons/` 下的 SVG 文件名；`region` 为 `china` 或 `global`，`label` 随语言翻译，`url` 保留平台提供的完整分享参数。入口自动显示在首页作品介绍和详情页头部。确认正式发布与日期后再更新状态和 `published_at`。有真实统计时再加 `measured_at` 与 `results: [{label, value}]`，同时在正文注明平台与统计口径。
 
 首页、详情模板、状态标签与 Next Move 均自动适配，不需要修改模板。最后一个 MOVE 会链接回第一个。不要用社媒播放量代替产品安装、激活或留存。
 
 ## 媒体与来源
 
-MOVE 01 复用 Kevin 本地制作档案中的真实 6.807 秒成片，MP4 未重新编码；封面与三张执行过程图均直接抽取实际帧。路径、来源与 SHA-256 见 `duolingo-media-provenance.json`。公开作品状态为 In Production，未宣称正式发布或最终审核通过。
+MOVE 01 复用 Kevin 本地制作档案中的真实 6.807 秒成片，MP4 未重新编码；封面与三张执行过程图均直接抽取实际帧。路径、来源与 SHA-256 见 `duolingo-media-provenance.json`。制作版本现提供微信视频号、小红书、X / Twitter 和 TikTok 四个平台的观看入口；创意状态仍为 In Production。
+
+社媒入口使用本地内联 SVG，不请求图标 CDN。微信视频号图标来自 [Remix Icon](https://github.com/Remix-Design/RemixIcon/blob/master/icons/Logos/wechat-channels-fill.svg)，小红书、X、TikTok 图标来自 [Simple Icons](https://github.com/simple-icons/simple-icons/tree/develop/icons)。图标作为装饰隐藏于辅助技术，链接保留可读的平台名称、新标签页提示和现有 `social_link_click` 事件。
 
 `captions` 的每个元素使用 `{src, lang, label}`，按页面语言选择默认字幕。新增视频应附准确字幕或文字稿，不要沿用 MOVE 01 的字幕。
 

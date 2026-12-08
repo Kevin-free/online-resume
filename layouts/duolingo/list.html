@@ -20,6 +20,7 @@
         <p class="move-summary">{{ .Params.summary }}</p>
         <p class="objective">{{ .Params.objective }}</p>
         <a class="text-link case-link" href="{{ .RelPermalink }}" data-analytics="move_detail_click" data-move="{{ .Params.move_number }}">{{ $copy.ui.case }} <span aria-hidden="true">↗</span></a>
+        {{ partial "duolingo/social.html" (dict "page" . "copy" $copy) }}
         <p class="quiet work-caption">{{ $copy.home.productionNote }}</p>
       </div>
       {{ partial "duolingo/video.html" (dict "page" . "copy" $copy "eager" (eq $i 0)) }}

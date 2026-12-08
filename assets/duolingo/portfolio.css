@@ -312,6 +312,72 @@ main:focus {
   max-width: 280px;
   margin-top: 24px;
 }
+.social-links {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+}
+.social-links-title {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+.social-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+}
+.social-group {
+  min-width: 0;
+}
+.social-region {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.social-region > span {
+  margin-right: 3px;
+}
+.social-platforms {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.social-platform {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 11px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  transition: background 0.18s, border-color 0.18s;
+}
+.social-platform:hover,
+.social-platform:focus-visible {
+  background: var(--soft);
+  border-color: var(--green-ink);
+  text-decoration: none;
+}
+.social-platform svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  fill: currentColor;
+}
+.social-platform--wechat-channels svg {
+  color: #ed8b23;
+}
+.social-platform--xiaohongshu svg {
+  color: #e32745;
+}
+.social-arrow {
+  font-size: 14px;
+  color: var(--muted);
+}
 .video-figure {
   width: 100%;
   min-width: 0;
@@ -1548,9 +1614,13 @@ html[lang="zh-CN"] .eyebrow {
     justify-self: start;
   }
   .move-intro .work-caption {
-    grid-row: 7;
+    grid-row: 8;
     font-size: 12px !important;
     max-width: 320px;
+    margin-top: 0;
+  }
+  .move-intro .social-links {
+    grid-row: 7;
     margin-top: 0;
   }
   .move-feature {
@@ -1734,13 +1804,17 @@ html[lang="zh-CN"] .eyebrow {
     grid-row: 5;
     margin-top: 0;
   }
+  .case-header .social-links {
+    grid-row: 6;
+    margin-top: 0;
+  }
   .case-hero > .video-figure {
     grid-column: 1;
     grid-row: 4;
   }
   .case-thinking {
     grid-column: 1;
-    grid-row: 6;
+    grid-row: 7;
     gap: 28px;
     margin-top: 4px;
   }
